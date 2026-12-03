@@ -1983,6 +1983,13 @@
                     "sha256": "cca1fc4989a617fbbb592ac34bb4497088d33868d9e6c98b54c10701aa7c9fb9",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T13:57:55Z",
+                    "sha256": "4ab9ae69d6d0f331d1512814ce481ec5c94a0eb7f5a836bf5a8268d37ab36f4a",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -2010,6 +2017,13 @@
                     "sha256": "9ced58efac620bef3a33af9dd0a99f99aa4f387a70c2fb5208e8d5ceff91bf05",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T13:09:08Z",
+                    "sha256": "4c5b05a4fd161408c9217cb006babb2873e21882af02873d2ba6c1dd9d4042b5",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -2037,6 +2051,13 @@
                     "sha256": "68ff06e46aafedc5ba1588f0c2c7d149a244b0b14710eccf19891b2977aacaad",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T13:31:06Z",
+                    "sha256": "a4a6ba3c88955b92bf41351ae3a30f0080f36919c2fcc5a5abf3163238493daf",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -2064,6 +2085,13 @@
                     "sha256": "4507cc130006b95a83cae51143dd8f8016effe7d38b8323fbb6b6800231f4171",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T13:28:49Z",
+                    "sha256": "e69d12187c4840f88981ba74657dc58bc47859eda03ee00b3bab1869556e6720",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -2091,6 +2119,13 @@
                     "sha256": "712c568ec150a71b7cd6dba50b49cc939803670dc7d93d9fe2bc4e5c4547a9f0",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T12:54:23Z",
+                    "sha256": "e807fb7d101c41bf3034fe80448813cd7d0127a7f1e612ba4ab8344f5c0fe3f5",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -2118,6 +2153,13 @@
                     "sha256": "bf633d9acd6ceb800e7940f01ab203e464b317c05b9e5781c2b1b082a9c5dec2",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v2",
                     "version": "v2"
+                },
+                {
+                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
+                    "created_at": "2026-12-02T13:21:17Z",
+                    "sha256": "4501e9b7931a69fe734f21fb9bd5f8b92b60b495e61a83d78b960414bcd4bb58",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v3",
+                    "version": "v3"
                 }
             ]
         },
@@ -4120,6 +4162,6 @@
             ]
         }
     ],
-    "timestamp": "2026-12-02T01:40:41.910079",
+    "timestamp": "2026-12-03T06:42:43.677681",
     "total": 305
 }
