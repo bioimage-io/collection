@@ -1,0 +1,250 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "rdf.yaml",
+                    "known_files": {
+                        "box_prompts.npy": "575790514a2970ce720247437cf109064a86a0ff1e159c405da40cec98c45b19",
+                        "cover_em.png": "f899eb775e225459a0b2ad91962ee9799f3dfedf8fb6454319b0a935c4e813f1",
+                        "documentation.md": "a8866cde1e7a7ed879a07b103e7b902ac4d079659b8f816002a3995019d0c82d",
+                        "embeddings.npy": "5bdfb9e69b9718c3223ff7c11a62595ea31fd7d1369100f6b261b5ed3043f79f",
+                        "environment.yaml": "7ec96a4bf24cc28d4145e6e08b33a9e634e84289f847916b41cf126d611eebe6",
+                        "https://github.com/computational-cell-analytics/micro-sam": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/box_prompts.npy?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/cover_em.png?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/documentation.md?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/embeddings.npy?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/environment.yaml?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/input.npy?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/mask.npy?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/predictor_adaptor.py?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/scores.npy?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/vit_t.pt?version=v3": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/vit_t_decoder.pt?version=v3": null,
+                        "input.npy": "29ce602a6b2347ab9d4bd6c37b424d27c2a7994187a5b581ef83484f08be6b83",
+                        "mask.npy": "e0aaaab2333271ceea0e1d1cb459a881938b07237562087fdd4a1dd108a0a89d",
+                        "predictor_adaptor.py": "7dad546ee39511a71d4c3c3365687aa9e4f788b29e6a3535c7b66e7b77bc3f51",
+                        "scores.npy": "83b991df73b63ab80d2406836401a79b9e78095bb5760ad64a8b2a0307465169",
+                        "vit_t.pt": "3bc964e07d284cbd88d2c2c92b39d3565376f6fe1cac635474978000d2c57258",
+                        "vit_t_decoder.pt": "4370fd14f60d5186d1b594de99a2dbe2e8e060800e64bb80f3a7ca5b293da174"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files?version=v3",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.12",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "inputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "inputs",
+                            1,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "outputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "outputs",
+                            1,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "outputs",
+                            2,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Found existing conda environment '41aac0e2e78eed8c1b3fd4a08a8f00531fea09c32a3003f3db7db1e25b38dc89'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output 'masks': 19163 of 4143404 elements disagree with expected values (0.5%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.00e+06 (= \\|1.00e+00 - 0.00e+00\\|/\\|0.00e+00 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(1065), 'x': np.int64(142)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n1.00e+00 (= \\|1.0000000e+00 - 0.0000000e+00\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(1065), 'x': np.int64(142)}",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "bioimageio.core",
+                        "with_traceback": false
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output 'scores': 2 of 2 elements disagree with expected values (100.0%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.37e-01 (= \\|7.27e-01 - 8.43e-01\\|/\\|8.43e-01 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n1.16e-01 (= \\|7.2676784e-01 - 8.4252954e-01\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0)}",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "bioimageio.core",
+                        "with_traceback": false
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output 'embeddings': 997918 of 1048576 elements disagree with expected values (95.2%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.33e+05 (= \\|3.90e-01 - -1.92e-06\\|/\\|-1.92e-06 + 1e-6\\|) at {'batch': np.int64(0), 'channel': np.int64(250), 'y': np.int64(14), 'x': np.int64(33)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n6.04e-01 (= \\|-2.1494547e-01 - 3.8892698e-01\\|) at {'batch': np.int64(0), 'channel': np.int64(87), 'y': np.int64(61), 'x': np.int64(47)}",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "bioimageio.core",
+                        "with_traceback": false
+                    }
+                ],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "micro_sam",
+                        "timm",
+                        {
+                            "pip": [
+                                "git+https://github.com/ChaoningZhang/MobileSAM.git"
+                            ]
+                        },
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip"
+                    ],
+                    "name": "sam"
+                },
+                "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nInvalidMatchSpec: Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': package name contains invalid characters (/)\n\n",
+                "status": "failed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 1",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 2",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.12.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.5.12",
+        "id": "greedy-whale",
+        "metadata_completeness": 0.41237113402061853,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/greedy-whale/files/rdf.yaml?version=v3",
+        "status": "valid-format",
+        "traceback": null,
+        "type": "model",
+        "version": "1",
+        "warnings": null
+    },
+    "error": "Output 'masks': 19163 of 4143404 elements disagree with expected values (0.5%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.00e+06 (= \\|1.00e+00 - 0.00e+00\\|/\\|0.00e+00 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(1065), 'x': np.int64(142)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n1.00e+00 (= \\|1.0000000e+00 - 0.0000000e+00\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(1065), 'x': np.int64(142)}\n\nOutput 'scores': 2 of 2 elements disagree with expected values (100.0%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.37e-01 (= \\|7.27e-01 - 8.43e-01\\|/\\|8.43e-01 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n1.16e-01 (= \\|7.2676784e-01 - 8.4252954e-01\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0)}\n\nOutput 'embeddings': 997918 of 1048576 elements disagree with expected values (95.2%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.33e+05 (= \\|3.90e-01 - -1.92e-06\\|/\\|-1.92e-06 + 1e-6\\|) at {'batch': np.int64(0), 'channel': np.int64(250), 'y': np.int64(14), 'x': np.int64(33)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n6.04e-01 (= \\|-2.1494547e-01 - 3.8892698e-01\\|) at {'batch': np.int64(0), 'channel': np.int64(87), 'y': np.int64(61), 'x': np.int64(47)}",
+    "links": [],
+    "score": 0.5,
+    "status": "failed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.11.0"
+}
