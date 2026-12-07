@@ -529,6 +529,7 @@
         "tool_compatibility_version_specific": {
             "biapy_3.7.3": 0.0,
             "bioimageio.core_0.11.0": 0.5,
+            "bioimageio.core_0.12.0": 0.5,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0b1": 0.0,
@@ -794,6 +795,342 @@
                     "warnings": null
                 },
                 "error": "Output 'masks': 1869 of 732160 elements disagree with expected values (0.3%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n1.00e+06 (= \\|1.00e+00 - 0.00e+00\\|/\\|0.00e+00 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(76), 'x': np.int64(0)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n1.00e+00 (= \\|1.0000000e+00 - 0.0000000e+00\\|) at {'batch': np.int64(0), 'object': np.int64(0), 'channel': np.int64(0), 'y': np.int64(76), 'x': np.int64(0)}\n\nOutput 'scores': 2 of 2 elements disagree with expected values (100.0%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n2.33e-01 (= \\|6.94e-01 - 9.05e-01\\|/\\|9.05e-01 + 1e-6\\|) at {'batch': np.int64(0), 'object': np.int64(1), 'channel': np.int64(0)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n2.11e-01 (= \\|6.9401985e-01 - 9.0454370e-01\\|) at {'batch': np.int64(0), 'object': np.int64(1), 'channel': np.int64(0)}\n\nOutput 'embeddings': 977063 of 1048576 elements disagree with expected values (93.2%). \nMax relative difference not accounted for by absolute tolerance (1.00e-03):\n6.66e+04 (= \\|-1.32e-01 - 9.83e-07\\|/\\|9.83e-07 + 1e-6\\|) at {'batch': np.int64(0), 'channel': np.int64(10), 'y': np.int64(24), 'x': np.int64(37)} \nMax absolute difference not accounted for by relative tolerance (1.00e-03):\n5.32e-01 (= \\|-3.2199469e-01 - 2.1004376e-01\\|) at {'batch': np.int64(0), 'channel': np.int64(184), 'y': np.int64(28), 'x': np.int64(11)}",
+                "links": [],
+                "score": 0.5,
+                "status": "failed"
+            },
+            "0.12.0": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": {
+                                "file_name": "rdf.yaml",
+                                "known_files": {
+                                    "box_prompts.npy": "ba0ed84525fc250518f8edd6936f94c7454e6f62685c902aaf085dbd0a8150c7",
+                                    "cover_lm.png": "fa16ac050017cab09507c08fd901117af5dde83adecee9ac7e64a352e7729b76",
+                                    "documentation.md": "542be472d61a5ae61b25530e348445bfe12a6d08576a89c7e16627334ff7268e",
+                                    "embeddings.npy": "7277139387f217d93508df60ce4a336433343d3e6625a1d7943a45c8d8b35640",
+                                    "environment.yaml": "7ec96a4bf24cc28d4145e6e08b33a9e634e84289f847916b41cf126d611eebe6",
+                                    "https://github.com/computational-cell-analytics/micro-sam": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/box_prompts.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/cover_lm.png?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/documentation.md?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/embeddings.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/environment.yaml?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/input.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/mask.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/predictor_adaptor.py?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/scores.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/vit_t.pt?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/vit_t_decoder.pt?version=v3": null,
+                                    "input.npy": "81248ee1a4b156b07640d1ca2b3a3c38af712b380331c04f78106d657a6ad057",
+                                    "mask.npy": "649d92ec795100d5c895c7642addf639126a285589bb16c4b860ebbd494ff89c",
+                                    "predictor_adaptor.py": "7dad546ee39511a71d4c3c3365687aa9e4f788b29e6a3535c7b66e7b77bc3f51",
+                                    "scores.npy": "491802c17999056c5ae8374507b4c736bcbce6b4de082a876db91eba8a9d781e",
+                                    "vit_t.pt": "32b92ab64959088878a1cc3e52b9b64aaa0ba4b24c98e9959746d7390bec7b7a",
+                                    "vit_t_decoder.pt": "95279735430ceb97026d5fdd127cf889205f784b0dd9927fe337fb342817ede6"
+                                },
+                                "original_source_name": null,
+                                "perform_io_checks": true,
+                                "root": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files?version=v3",
+                                "update_hashes": false
+                            },
+                            "errors": [],
+                            "loc": [],
+                            "name": "Successfully created `ModelDescr` instance.",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.15",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        1,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        1,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        2,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Created conda environment '41aac0e2e78eed8c1b3fd4a08a8f00531fea09c32a3003f3db7db1e25b38dc89'",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'masks': 1869 of 732160 elements (0.3%) disagree with expected values (tolerance: 0.1%).",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'scores': 2 of 2 elements (100.0%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.33e-01 (= \\|6.94e-01 - 9.05e-01\\|/\\|9.05e-01 + 1e-6\\|) at {'batch': 0, 'object': 1, 'channel': 0} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 2.11e-01 (= \\|6.9401985e-01 - 9.0454370e-01\\|) at {'batch': 0, 'object': 1, 'channel': 0}",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'embeddings': 977061 of 1048576 elements (93.2%) disagree with expected values (tolerance: 0.1%).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 6.66e+04 (= \\|-1.32e-01 - 9.83e-07\\|/\\|9.83e-07 + 1e-6\\|) at {'batch': 0, 'channel': 10, 'y': 24, 'x': 37} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.32e-01 (= \\|-3.2199559e-01 - 2.1004376e-01\\|) at {'batch': 0, 'channel': 184, 'y': 28, 'x': 11}",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "micro_sam",
+                                    "timm",
+                                    {
+                                        "pip": [
+                                            "git+https://github.com/ChaoningZhang/MobileSAM.git"
+                                        ]
+                                    },
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip"
+                                ],
+                                "name": "sam"
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nInvalidMatchSpec: Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': package name contains invalid characters (/)\n\n",
+                            "status": "failed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Block shape has inconsistent sizes across members: {'channel': '4 != 3 (from image)'}",
+                                    "traceback_html": "<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<style>\n.r1 {color: #800000; text-decoration-color: #800000}\n.r2 {color: #800000; text-decoration-color: #800000; font-weight: bold}\n.r3 {color: #bf7f7f; text-decoration-color: #bf7f7f; font-weight: bold}\n.r4 {color: #7f7f7f; text-decoration-color: #7f7f7f}\n.r5 {font-weight: bold}\n.r6 {color: #808000; text-decoration-color: #808000}\n.r7 {color: #0000ff; text-decoration-color: #0000ff}\n.r8 {color: #00ffff; text-decoration-color: #00ffff; font-weight: bold; text-decoration: underline}\n.r9 {font-weight: bold; text-decoration: underline}\n.r10 {color: #ff00ff; text-decoration-color: #ff00ff}\n.r11 {color: #00ffff; text-decoration-color: #00ffff}\n.r12 {color: #0000ff; text-decoration-color: #0000ff; font-weight: bold; text-decoration: underline}\n.r13 {color: #808000; text-decoration-color: #808000; font-weight: bold; text-decoration: underline}\n.r14 {color: #ff0000; text-decoration-color: #ff0000; font-weight: bold}\n.r15 {color: #008000; text-decoration-color: #008000}\nbody {\n    color: #000000;\n    background-color: #ffffff;\n}\n</style>\n</head>\n<body>\n    <pre style=\"font-family:Menlo,'DejaVu Sans Mono',consolas,'Courier New',monospace\"><code style=\"font-family:inherit\"><span class=\"r1\">╭─────────────────────────────── </span><span class=\"r2\">Traceback </span><span class=\"r3\">(most recent call last)</span><span class=\"r1\"> ────────────────────────────────╮</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">_resource_tests.py</span>:1188 in _tes <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1185 </span><span class=\"r4\">│   │   │   │   │   │   </span>+ <span class=\"r6\">&quot;reproducibility. Input and block sizes: &quot;</span>                      <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1186 </span><span class=\"r4\">│   │   │   │   │   │   </span>+ <span class=\"r6\">f&quot;{</span>concatenable_sizes<span class=\"r6\">}&quot;</span>                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1187 </span><span class=\"r4\">│   │   │   │   │   </span>)                                                                     <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>1188 <span class=\"r4\">│   │   │   │   </span>results_not_postprocessed = prediction_pipeline.predict_with_blocking(    <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1189 </span><span class=\"r4\">│   │   │   │   │   </span>test_input,                                                           <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1190 </span><span class=\"r4\">│   │   │   │   │   </span>ns=ns,                                                                <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1191 </span><span class=\"r4\">│   │   │   │   │   </span>batch_size=<span class=\"r7\">1</span>,                                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">_prediction_pipeline.py</span>:211 in  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">208 </span><span class=\"r4\">│   │   │   │   </span>skip_output_cropping=skip_output_cropping,                                 <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">209 </span><span class=\"r4\">│   │   │   </span>)                                                                              <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">210 </span><span class=\"r4\">│   │   </span>                                                                                   <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>211 <span class=\"r4\">│   │   </span><span class=\"r7\">return</span> <span class=\"r8\">self</span><span class=\"r9\">._predict_with_blocking_impl(</span>                                           <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">212 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">sample,</span>                                                                        <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">213 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">ns=ns,</span>                                                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">214 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">skip_input_padding=skip_input_padding,</span>                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">_prediction_pipeline.py</span>:268 in  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">265 </span><span class=\"r4\">│   │   │   │   </span>                                                                           <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">266 </span><span class=\"r4\">│   │   │   │   </span>block_shape[ipt.id][a.id] = axis_size                                      <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">267 </span><span class=\"r4\">│   │   </span>                                                                                   <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>268 <span class=\"r4\">│   │   </span><span class=\"r7\">return</span> <span class=\"r8\">self</span><span class=\"r9\">._predict_with_fixed_blocking_impl(</span>                                     <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">269 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">sample,</span>                                                                        <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">270 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">block_shape=block_shape,</span>                                                       <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">271 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">skip_input_padding=skip_input_padding,</span>                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">_prediction_pipeline.py</span>:587 in  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">584 </span><span class=\"r4\">│   │   </span><span class=\"r7\">if</span> <span class=\"r10\">not</span> skip_preprocessing:                                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">585 </span><span class=\"r4\">│   │   │   </span><span class=\"r11\">self</span>.apply_preprocessing(sample)                                               <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">586 </span><span class=\"r4\">│   │   </span>                                                                                   <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>587 <span class=\"r4\">│   │   </span>output_members = <span class=\"r8\">self</span><span class=\"r9\">._forward_with_fixed_blocking(</span>                                <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">588 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">sample.members,</span>                                                                <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">589 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">chunk_shape=settings.processing_chunk_min_bytes,</span>                               <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">590 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">block_shape=block_shape,</span>                                                       <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">_prediction_pipeline.py</span>:637 in  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">634 </span><span class=\"r4\">│   │   │   </span><span class=\"r7\">for</span> m, t <span class=\"r10\">in</span> sample_members.items()                                             <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">635 </span><span class=\"r4\">│   │   </span>}                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">636 </span><span class=\"r4\">│   │   </span>                                                                                   <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>637 <span class=\"r4\">│   │   </span><span class=\"r7\">return</span> <span class=\"r9\">apply_blockwise(</span>                                                            <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">638 </span><span class=\"r4\">│   │   │   </span><span class=\"r8\">self</span><span class=\"r9\">._forward,</span>                                                                 <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">639 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">sample_members,</span>                                                                <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">640 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">chunk_shape=chunk_shape,</span>                                                       <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">block.py</span>:699 in apply_blockwise <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 696 </span><span class=\"r4\">│   │   │   </span>max_block_shape[m][d] = effective_bs                                          <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 697 </span><span class=\"r4\">│   </span>                                                                                      <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 698 </span><span class=\"r4\">│   </span><span class=\"r7\">if</span> <span class=\"r11\">isinstance</span>(chunk_shape, <span class=\"r11\">int</span>):                                                      <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span> 699 <span class=\"r4\">│   │   </span>chunk_shape = <span class=\"r9\">get_chunk_shape(</span>                                                    <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 700 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">inputs,</span>                                                                       <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 701 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">block_shape=max_block_shape,</span>                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\"> 702 </span><span class=\"r4\">│   │   │   </span><span class=\"r9\">chunk_min_bytes=chunk_shape,</span>                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r4\">/home/runner/.local/lib/python3.14/site-packages/bioimageio/core/</span><span class=\"r5\">block.py</span>:1031 in get_chunk_shap <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>                                                                                                  <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1028 </span><span class=\"r4\">│   │   </span><span class=\"r7\">for</span> d, s <span class=\"r10\">in</span> dim_sizes.items()                                                     <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1029 </span><span class=\"r4\">│   │   </span><span class=\"r7\">if</span> d <span class=\"r10\">in</span> bs <span class=\"r10\">and</span> bs[d] != s                                                         <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1030 </span><span class=\"r4\">│   </span>}:                                                                                    <span class=\"r1\">│</span>\n<span class=\"r1\">│</span> <span class=\"r1\">❱ </span>1031 <span class=\"r4\">│   │   </span><span class=\"r12\">raise</span><span class=\"r9\"> </span><span class=\"r8\">ValueError</span><span class=\"r9\">(</span>                                                                 <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1032 </span><span class=\"r4\">│   │   │   </span><span class=\"r13\">f&quot;Block shape has inconsistent sizes across members: {</span><span class=\"r9\">inconsistent</span><span class=\"r13\">}&quot;</span>          <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1033 </span><span class=\"r4\">│   │   </span><span class=\"r9\">)</span>                                                                                 <span class=\"r1\">│</span>\n<span class=\"r1\">│</span>   <span class=\"r4\">1034 </span>                                                                                          <span class=\"r1\">│</span>\n<span class=\"r1\">╰──────────────────────────────────────────────────────────────────────────────────────────────────╯</span>\n<span class=\"r14\">ValueError: </span>Block shape has inconsistent sizes across members: <span class=\"r5\">{</span><span class=\"r15\">&#x27;channel&#x27;</span>: <span class=\"r15\">&#x27;4 != 3 (from image)&#x27;</span><span class=\"r5\">}</span>\n</code></pre>\n</body>\n</html>\n",
+                                    "traceback_md": "╭─────────────────────────────── Traceback (most recent call last) ────────────────────────────────╮\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/_resource_tests.py:1188 in _tes │\n│                                                                                                  │\n│   1185 │   │   │   │   │   │   + \"reproducibility. Input and block sizes: \"                      │\n│   1186 │   │   │   │   │   │   + f\"{concatenable_sizes}\"                                         │\n│   1187 │   │   │   │   │   )                                                                     │\n│ ❱ 1188 │   │   │   │   results_not_postprocessed = prediction_pipeline.predict_with_blocking(    │\n│   1189 │   │   │   │   │   test_input,                                                           │\n│   1190 │   │   │   │   │   ns=ns,                                                                │\n│   1191 │   │   │   │   │   batch_size=1,                                                         │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/_prediction_pipeline.py:211 in  │\n│                                                                                                  │\n│   208 │   │   │   │   skip_output_cropping=skip_output_cropping,                                 │\n│   209 │   │   │   )                                                                              │\n│   210 │   │                                                                                      │\n│ ❱ 211 │   │   return self._predict_with_blocking_impl(                                           │\n│   212 │   │   │   sample,                                                                        │\n│   213 │   │   │   ns=ns,                                                                         │\n│   214 │   │   │   skip_input_padding=skip_input_padding,                                         │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/_prediction_pipeline.py:268 in  │\n│                                                                                                  │\n│   265 │   │   │   │                                                                              │\n│   266 │   │   │   │   block_shape[ipt.id][a.id] = axis_size                                      │\n│   267 │   │                                                                                      │\n│ ❱ 268 │   │   return self._predict_with_fixed_blocking_impl(                                     │\n│   269 │   │   │   sample,                                                                        │\n│   270 │   │   │   block_shape=block_shape,                                                       │\n│   271 │   │   │   skip_input_padding=skip_input_padding,                                         │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/_prediction_pipeline.py:587 in  │\n│                                                                                                  │\n│   584 │   │   if not skip_preprocessing:                                                         │\n│   585 │   │   │   self.apply_preprocessing(sample)                                               │\n│   586 │   │                                                                                      │\n│ ❱ 587 │   │   output_members = self._forward_with_fixed_blocking(                                │\n│   588 │   │   │   sample.members,                                                                │\n│   589 │   │   │   chunk_shape=settings.processing_chunk_min_bytes,                               │\n│   590 │   │   │   block_shape=block_shape,                                                       │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/_prediction_pipeline.py:637 in  │\n│                                                                                                  │\n│   634 │   │   │   for m, t in sample_members.items()                                             │\n│   635 │   │   }                                                                                  │\n│   636 │   │                                                                                      │\n│ ❱ 637 │   │   return apply_blockwise(                                                            │\n│   638 │   │   │   self._forward,                                                                 │\n│   639 │   │   │   sample_members,                                                                │\n│   640 │   │   │   chunk_shape=chunk_shape,                                                       │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/block.py:699 in apply_blockwise │\n│                                                                                                  │\n│    696 │   │   │   max_block_shape[m][d] = effective_bs                                          │\n│    697 │                                                                                         │\n│    698 │   if isinstance(chunk_shape, int):                                                      │\n│ ❱  699 │   │   chunk_shape = get_chunk_shape(                                                    │\n│    700 │   │   │   inputs,                                                                       │\n│    701 │   │   │   block_shape=max_block_shape,                                                  │\n│    702 │   │   │   chunk_min_bytes=chunk_shape,                                                  │\n│                                                                                                  │\n│ /home/runner/.local/lib/python3.14/site-packages/bioimageio/core/block.py:1031 in get_chunk_shap │\n│                                                                                                  │\n│   1028 │   │   for d, s in dim_sizes.items()                                                     │\n│   1029 │   │   if d in bs and bs[d] != s                                                         │\n│   1030 │   }:                                                                                    │\n│ ❱ 1031 │   │   raise ValueError(                                                                 │\n│   1032 │   │   │   f\"Block shape has inconsistent sizes across members: {inconsistent}\"          │\n│   1033 │   │   )                                                                                 │\n│   1034                                                                                           │\n╰──────────────────────────────────────────────────────────────────────────────────────────────────╯\nValueError: Block shape has inconsistent sizes across members: {'channel': '4 != 3 (from image)'}\n",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": true
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs blockwise (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "micro_sam",
+                                    "timm",
+                                    {
+                                        "pip": [
+                                            "git+https://github.com/ChaoningZhang/MobileSAM.git"
+                                        ]
+                                    },
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip"
+                                ],
+                                "name": "sam"
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nInvalidMatchSpec: Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': package name contains invalid characters (/)\n\n",
+                            "status": "failed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "(n=0) Expected output shape {'batch': 1, 'object': _DataDepSize(min=1, max=None), 'channel': 1, 'y': 520, 'x': 704}, but got Frozen({'batch': 1, 'object': -1, 'channel': 1, 'y': 520, 'x': 704}) (diff: {'object': -1})",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "failed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "(n=1) Expected output shape {'batch': 1, 'object': _DataDepSize(min=1, max=None), 'channel': 1, 'y': 521, 'x': 705}, but got Frozen({'batch': 1, 'object': -1, 'channel': 1, 'y': 521, 'x': 705}) (diff: {'object': -1})",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 1",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "failed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "(n=2) Expected output shape {'batch': 1, 'object': _DataDepSize(min=1, max=None), 'channel': 1, 'y': 522, 'x': 706}, but got Frozen({'batch': 1, 'object': -1, 'channel': 1, 'y': 522, 'x': 706}) (diff: {'object': -1})",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 2",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "failed",
+                            "warnings": []
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.15.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.15",
+                    "id": "faithful-chicken",
+                    "metadata_completeness": 0.41237113402061853,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v3",
+                    "status": "valid-format",
+                    "traceback": null,
+                    "type": "model",
+                    "version": "1.1",
+                    "warnings": null
+                },
+                "error": "Output 'masks': 1869 of 732160 elements (0.3%) disagree with expected values (tolerance: 0.1%).\n\nOutput 'scores': 2 of 2 elements (100.0%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.33e-01 (= \\|6.94e-01 - 9.05e-01\\|/\\|9.05e-01 + 1e-6\\|) at {'batch': 0, 'object': 1, 'channel': 0} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 2.11e-01 (= \\|6.9401985e-01 - 9.0454370e-01\\|) at {'batch': 0, 'object': 1, 'channel': 0}\n\nOutput 'embeddings': 977061 of 1048576 elements (93.2%) disagree with expected values (tolerance: 0.1%).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 6.66e+04 (= \\|-1.32e-01 - 9.83e-07\\|/\\|9.83e-07 + 1e-6\\|) at {'batch': 0, 'channel': 10, 'y': 24, 'x': 37} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.32e-01 (= \\|-3.2199559e-01 - 2.1004376e-01\\|) at {'batch': 0, 'channel': 184, 'y': 28, 'x': 11}\n\n...",
                 "links": [],
                 "score": 0.5,
                 "status": "failed"

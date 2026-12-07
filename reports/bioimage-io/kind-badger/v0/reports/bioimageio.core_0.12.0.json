@@ -1,0 +1,219 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "rdf.yaml",
+                    "known_files": {
+                        "bmz_model.py": "a0a0eda4a48303c0893ef3841a26f825d07f8d452529015373ea3282af2357dc",
+                        "config.yaml": "81f4fa8d094c679a4aeedb130c8044625bb1891c52b4d13287a5e457031b3179",
+                        "cover.png": "a84b80ff63b0454910e63220a04e1c6e0bcdee68300ef9c6214f1cc4696be7cb",
+                        "doc.md": "6b44675f0f688c9c1dda1efd6c42ab095f54262f22fd8150cf6ce764a72dd330",
+                        "https://github.com/juglab/scSplit": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/bmz_model.py?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/config.yaml?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/cover.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/doc.md?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/input_sample.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/joint_indi_plus_PaviaATN.pth?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/output_sample.npy?version=v0": null,
+                        "input_sample.npy": "675135a2b23d7f6f43a9a0f4f75999542c870443a59322601f9461586413e5be",
+                        "joint_indi_plus_PaviaATN.pth": "bcbffcb8203ab0b0ebcb8f54a1c837a0d9387e77a07f760b459b45aaa7b6e741",
+                        "output_sample.npy": "bdd823f2c4b5680aee756d961f6a168477f3c639519a1562c9399e6cde8c36a9"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files?version=v0",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.15",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "inputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "outputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Found existing conda environment 'f923abbcd927e1b70f314f29827668de2b128bac170663b23d97aaff14a5c225'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output 'masks': 297758 of 524288 elements (56.8%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.10e-02 (= \\|2.31e+02 - 2.36e+02\\|/\\|2.36e+02 + 1e-6\\|) at {'batch': 0, 'channel': 0, 'y': 336, 'x': 416} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 6.03e+00 (= \\|3.7076907e+02 - 3.7679742e+02\\|) at {'batch': 0, 'channel': 0, 'y': 33, 'x': 451}",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "bioimageio.core",
+                        "with_traceback": false
+                    }
+                ],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.9.1",
+                        "torchvision==0.24.1"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "failed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output 'masks': 586232 of 1048576 elements (55.9%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.08e-02 (= \\|2.07e+02 - 2.11e+02\\|/\\|2.11e+02 + 1e-6\\|) at {'batch': 0, 'channel': 0, 'y': 96, 'x': 449} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.80e+00 (= \\|3.5225903e+02 - 3.5805878e+02\\|) at {'batch': 0, 'channel': 0, 'y': 496, 'x': 442}",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "bioimageio.core",
+                        "with_traceback": false
+                    }
+                ],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs blockwise (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.9.1",
+                        "torchvision==0.24.1"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "failed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 2 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.15.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.5.15",
+        "id": "kind-badger",
+        "metadata_completeness": 0.7993197278911565,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/rdf.yaml?version=v0",
+        "status": "valid-format",
+        "traceback": null,
+        "type": "model",
+        "version": "1.0.0",
+        "warnings": null
+    },
+    "error": "Output 'masks': 297758 of 524288 elements (56.8%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.10e-02 (= \\|2.31e+02 - 2.36e+02\\|/\\|2.36e+02 + 1e-6\\|) at {'batch': 0, 'channel': 0, 'y': 336, 'x': 416} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 6.03e+00 (= \\|3.7076907e+02 - 3.7679742e+02\\|) at {'batch': 0, 'channel': 0, 'y': 33, 'x': 451}\n\nOutput 'masks': 586232 of 1048576 elements (55.9%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.08e-02 (= \\|2.07e+02 - 2.11e+02\\|/\\|2.11e+02 + 1e-6\\|) at {'batch': 0, 'channel': 0, 'y': 96, 'x': 449} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.80e+00 (= \\|3.5225903e+02 - 3.5805878e+02\\|) at {'batch': 0, 'channel': 0, 'y': 496, 'x': 442}",
+    "links": [],
+    "score": 0.5,
+    "status": "failed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.12.0"
+}
