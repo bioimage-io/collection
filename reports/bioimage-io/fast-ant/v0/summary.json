@@ -228,14 +228,14 @@
     },
     "rdf_yaml_sha256": "9df7866cea72deb1eff01b16b7b26479e21e6bd5ba83cb982fb2be747f53e6e8",
     "scores": {
-        "core_compatibility": 0.5,
+        "core_compatibility": 0.25,
         "metadata_completeness": 0.4824561403508772,
-        "metadata_format": 1.0,
-        "overall_compatibility": 0.5789473684210527,
+        "metadata_format": 0.5,
+        "overall_compatibility": 0.3914473684210526,
         "overall_partner_tool_compatibility": 0.3333333333333333,
         "tool_compatibility": {
             "biapy": 1.0,
-            "bioimageio.core": 0.5,
+            "bioimageio.core": 0.25,
             "careamics": 0.0,
             "ilastik": 0.0
         },
@@ -244,6 +244,7 @@
             "biapy_3.7.2": 1.0,
             "biapy_3.7.3": 1.0,
             "bioimageio.core_0.11.0": 0.5,
+            "bioimageio.core_0.12.0": 0.0,
             "careamics_0.3.4": 0.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
@@ -446,6 +447,84 @@
                 "error": "Value error, Error calling function `package_file_descr_serializer`: TypeError: 'index_key' is expected to be an integer or a string, got 'SerializationInfo(include=None, exclude=None, context=None, mode='json', by_alias=False, exclude_unset=True, exclude_defaults=False, exclude_none=False, exclude_computed_fields=False, round_trip=False, serialize_as_any=False)'",
                 "links": [],
                 "score": 0.5,
+                "status": "failed"
+            },
+            "0.12.0": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [],
+                                    "msg": "Value error, config.bioimageio.reproducibility_tolerance.absolute_tolerance=0.001 > 0.01*0.008747898042201996 (1% of the maximum value of the test tensor 'masks')",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "value_error",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.15",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "failed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "documentation"
+                                    ],
+                                    "msg": "No '# Validation' (sub)section found in source=RelativePath('documentation.md') sha256='fe7cf98f3a62be798dc08144598af10d92fb242a73c43c5a02ec58303f476c90'.",
+                                    "severity": 30,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.15.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.15",
+                    "id": "fast-ant",
+                    "metadata_completeness": 0.0,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/fast-ant/files/bioimageio.yaml?version=v0",
+                    "status": "failed",
+                    "traceback": null,
+                    "type": "model",
+                    "version": "0.1.0",
+                    "warnings": null
+                },
+                "error": "Value error, config.bioimageio.reproducibility_tolerance.absolute_tolerance=0.001 > 0.01*0.008747898042201996 (1% of the maximum value of the test tensor 'masks')",
+                "links": [],
+                "score": 0.0,
                 "status": "failed"
             }
         },
