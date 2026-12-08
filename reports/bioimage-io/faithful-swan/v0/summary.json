@@ -437,6 +437,7 @@
             "bioimageio.core_0.10.3": 0.5,
             "bioimageio.core_0.10.4": 0.5,
             "bioimageio.core_0.11.0": 0.5,
+            "bioimageio.core_0.12.0": 0.5,
             "bioimageio.core_0.9.5": 0.5,
             "bioimageio.core_0.9.6": 0.5,
             "careamics_0.0.18": 0.0,
@@ -1338,6 +1339,223 @@
                     "warnings": null
                 },
                 "error": "Failed to import bmz_model.py\n\nFailed to import bmz_model.py",
+                "links": [],
+                "score": 0.5,
+                "status": "failed"
+            },
+            "0.12.0": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": {
+                                "file_name": "rdf.yaml",
+                                "known_files": {
+                                    "bmz_model.py": "a0a0eda4a48303c0893ef3841a26f825d07f8d452529015373ea3282af2357dc",
+                                    "config.yaml": "62eef4a8e24aaf4d81060d85569966dbcde881c036837a76f86c8ae56bc90eb6",
+                                    "cover.png": "de4bce2f5913367c549bd3fb94a66a45a1c4580c51ec29f27fdfc9ca83683d51",
+                                    "doc.md": "13eb317d76710c983ea0bad62c47e5f49d0a368f7f032e96670c354c5f881e18",
+                                    "https://github.com/juglab/scSplit": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/bmz_model.py?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/config.yaml?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/cover.png?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/doc.md?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/input_sample.npy?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/joint_indi_plus_HTT24.pth?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/output_sample.npy?version=v0": null,
+                                    "input_sample.npy": "569244e1155e36af1f52d19fdcb2d22835d2b4aecac9f6a7a77137859fcc5846",
+                                    "joint_indi_plus_HTT24.pth": "712c41d4a0cebb2646a6853320bd3a1ad5eb82807c1a549a3a1bcb39db8f07ea",
+                                    "output_sample.npy": "59338f34cb8b454853d69e5a87cc9315af494c6425c6fee98c16c46d488a5bb6"
+                                },
+                                "original_source_name": null,
+                                "perform_io_checks": true,
+                                "root": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files?version=v0",
+                                "update_hashes": false
+                            },
+                            "errors": [],
+                            "loc": [],
+                            "name": "Successfully created `ModelDescr` instance.",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.15",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Found existing conda environment 'f923abbcd927e1b70f314f29827668de2b128bac170663b23d97aaff14a5c225'",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'masks': 500264 of 524288 elements (95.4%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.26e+00 (= \\|4.18e+02 - 1.28e+02\\|/\\|1.28e+02 + 1e-6\\|) at {'batch': 0, 'channel': 1, 'y': 187, 'x': 46} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.04e+02 (= \\|5.0465454e+02 - 1.0089913e+03\\|) at {'batch': 0, 'channel': 1, 'y': 190, 'x': 46}",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip",
+                                    "pytorch==2.9.1",
+                                    "torchvision==0.24.1"
+                                ],
+                                "name": null
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                            "status": "failed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'masks': 1000904 of 1048576 elements (95.5%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.25e+00 (= \\|4.17e+02 - 1.28e+02\\|/\\|1.28e+02 + 1e-6\\|) at {'batch': 1, 'channel': 1, 'y': 187, 'x': 46} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.06e+02 (= \\|5.0332855e+02 - 1.0089913e+03\\|) at {'batch': 0, 'channel': 1, 'y': 190, 'x': 46}",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "bioimageio.core",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs blockwise (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip",
+                                    "pytorch==2.9.1",
+                                    "torchvision==0.24.1"
+                                ],
+                                "name": null
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                            "status": "failed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 2 and size parameter n: 0",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.15.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.15",
+                    "id": "faithful-swan",
+                    "metadata_completeness": 0.8006756756756757,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-swan/files/rdf.yaml?version=v0",
+                    "status": "valid-format",
+                    "traceback": null,
+                    "type": "model",
+                    "version": "1.0.0",
+                    "warnings": null
+                },
+                "error": "Output 'masks': 500264 of 524288 elements (95.4%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.26e+00 (= \\|4.18e+02 - 1.28e+02\\|/\\|1.28e+02 + 1e-6\\|) at {'batch': 0, 'channel': 1, 'y': 187, 'x': 46} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.04e+02 (= \\|5.0465454e+02 - 1.0089913e+03\\|) at {'batch': 0, 'channel': 1, 'y': 190, 'x': 46}\n\nOutput 'masks': 1000904 of 1048576 elements (95.5%) disagree with expected values (tolerance: 100.0 ppm).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 2.25e+00 (= \\|4.17e+02 - 1.28e+02\\|/\\|1.28e+02 + 1e-6\\|) at {'batch': 1, 'channel': 1, 'y': 187, 'x': 46} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 5.06e+02 (= \\|5.0332855e+02 - 1.0089913e+03\\|) at {'batch': 0, 'channel': 1, 'y': 190, 'x': 46}",
                 "links": [],
                 "score": 0.5,
                 "status": "failed"

@@ -253,14 +253,14 @@
     },
     "rdf_yaml_sha256": "a4dfb64a9a84bbc361db77ca5791a1683a64d5d288cbb62cab6b859427176edf",
     "scores": {
-        "core_compatibility": 0.5,
+        "core_compatibility": 1.0,
         "metadata_completeness": 0.782051282051282,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.5705128205128205,
+        "overall_compatibility": 0.6955128205128205,
         "overall_partner_tool_compatibility": 0.0,
         "tool_compatibility": {
             "biapy": 0.0,
-            "bioimageio.core": 0.5,
+            "bioimageio.core": 1.0,
             "careamics": 0.0,
             "deepimagej": 0.0,
             "ilastik": 0.0
@@ -275,6 +275,7 @@
             "biapy_3.7.3": 0.0,
             "bioimageio.core_0.10.4": 0.0,
             "bioimageio.core_0.11.0": 0.5,
+            "bioimageio.core_0.12.0": 1.0,
             "bioimageio.core_0.9.3": 0.0,
             "bioimageio.core_0.9.4": 0.0,
             "bioimageio.core_0.9.5": 0.5,
@@ -582,6 +583,192 @@
                 "links": [],
                 "score": 0.5,
                 "status": "failed"
+            },
+            "0.12.0": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": {
+                                "file_name": "bioimageio.yaml",
+                                "known_files": {
+                                    "MitoNet.md": "d4f8dc02666520e7283598c266a5ab140652055c03b7ba8c47ccde2ecaa1892c",
+                                    "MitoNet_v1_weights.pth": "ca9f7de681c94b1e89d20cab21ec39135415fc2c8798292cd1f0f6a33aa1e18b",
+                                    "em.png": "4e4b862f32036b451002a4486a4e6ebd695292e944a2e322a2b3c16480d592af",
+                                    "environment.yaml": "cf72943b4ab995ce6dd1d54637e38935e831c22b8542ec3de1d9ba3bb4112b9c",
+                                    "https://github.com/volume-em/empanada-napari": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/MitoNet.md?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/MitoNet_v1_weights.pth?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/em.png?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/environment.yaml?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/infer_2d.py?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/out.npy?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/out.png?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/seg.png?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/test.npy?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/test.tiff?version=v0": null,
+                                    "infer_2d.py": "7d76a7c6e020e021eb97f56b3fab2e109863f0dc1fd06489f3cf305ec034dbe3",
+                                    "out.npy": "9a5200940d46e05c1eadcad1690e0c2fda1ae7659a15ce2a446a87113b5dd96c",
+                                    "out.png": "9ebc24dd39578b6188a9a61a8fe313e94a9eef19f25336088f628a2a0e3813f0",
+                                    "seg.png": "689045983dd665a29cf9dc646cd1bf4cb14e3f613cf50af3a404ed454b88bf7f",
+                                    "test.npy": "dd6f521adaf15d77a2c0f3d6e66abf1e7cd406a3687a1682f586d55c7d879c7d",
+                                    "test.tiff": "e7e344f34ff5854bb43448b92ebd64642c214374c1311c2e962d2838d3880da8"
+                                },
+                                "original_source_name": null,
+                                "perform_io_checks": true,
+                                "root": "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files?version=v0",
+                                "update_hashes": false
+                            },
+                            "errors": [],
+                            "loc": [],
+                            "name": "Successfully created `ModelDescr` instance.",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.15",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "name"
+                                    ],
+                                    "msg": "Name longer than 64 characters.",
+                                    "severity": 20,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "documentation"
+                                    ],
+                                    "msg": "No '# Validation' (sub)section found in source=RelativePath('MitoNet.md') sha256='d4f8dc02666520e7283598c266a5ab140652055c03b7ba8c47ccde2ecaa1892c'.",
+                                    "severity": 30,
+                                    "type": "warning"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Created conda environment '76b15d2156baa066a907a7d583abfec76ff6e468ee455828a82b02db3004b04d'",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "empanada-dl>=0.1.5",
+                                    "imagecodecs",
+                                    "pip",
+                                    "scikit-image>=0.18"
+                                ],
+                                "name": null
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output `output0`: all elements agree with expected values. ",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 1",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 2",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.15.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.15",
+                    "id": "stupendous-sheep",
+                    "metadata_completeness": 0.6379310344827587,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/bioimageio.yaml?version=v0",
+                    "status": "passed",
+                    "traceback": null,
+                    "type": "model",
+                    "version": 1,
+                    "warnings": null
+                },
+                "error": null,
+                "links": [
+                    "bioimageio/bioimageio.core"
+                ],
+                "score": 1.0,
+                "status": "passed"
             },
             "0.9.3": {
                 "badge": null,
