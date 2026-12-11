@@ -1,0 +1,189 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "rdf.yaml",
+                    "known_files": {
+                        "confocal_3D_unet_ovules_nuclei_ds1x.pytorch": "a02824ac1a3ac43122ba6345804664be7d70124ac23b07cd1c488818b61895ef",
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/confocal_3D_unet_ovules_nuclei_ds1x.pytorch?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/doc.md?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/pmaps.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/raw.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/test-input.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/test-output.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/torchscript_tracing.pt?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/unet.py?version=v0": null,
+                        "torchscript_tracing.pt": "b3f6e6597ddf5d937f054020e596184612314b2b17a75eff7ffe942cf652c3e5"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files?version=v0",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.4.10",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict",
+                            "pytorch_version"
+                        ],
+                        "msg": "missing. Please specify the PyTorch version these PyTorch state dict weights were created with.",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "torchscript",
+                            "pytorch_version"
+                        ],
+                        "msg": "missing. Please specify the PyTorch version these Torchscript weights were created with.",
+                        "severity": 35,
+                        "type": "warning"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Using existing conda environment '858ae820c38a9d02d721250f0f46170e9c2db4c350deae22c3579444cca24111'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.14.1",
+                        "torchvision==0.29.1"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output `output0`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Using existing conda environment '858ae820c38a9d02d721250f0f46170e9c2db4c350deae22c3579444cca24111'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Reproduce test outputs from test inputs (torchscript)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.14.1",
+                        "torchvision==0.29.1"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "torchscript"
+                        ],
+                        "msg": "Output `output0`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.17.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.4.10",
+        "id": "10.5281/zenodo.7772662/7781091",
+        "metadata_completeness": 0.6486486486486487,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-fish/files/rdf.yaml?version=v0",
+        "status": "passed",
+        "traceback": null,
+        "type": "model",
+        "version": 1,
+        "warnings": null
+    },
+    "error": null,
+    "links": [
+        "bioimageio/bioimageio.core"
+    ],
+    "score": 1.0,
+    "status": "passed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.12.1"
+}
