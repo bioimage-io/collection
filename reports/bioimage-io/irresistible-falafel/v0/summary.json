@@ -1,0 +1,89 @@
+{
+    "rdf_content": {
+        "name": "Drosophila embryo wound healing and wound edge segmentation",
+        "description": "Confocal time-lapse videos of laser-wounded Drosophila embryos (sqhGFP, stage 17) healing, with wound-edge segmentations for every frame.",
+        "covers": [
+            {
+                "source": "cover.png",
+                "sha256": "f7d32c8af228b8036e58a3c55c2aeb81e3c7751a1d6302f89e2fe5332bcebc97"
+            }
+        ],
+        "documentation": {
+            "source": "README.md",
+            "sha256": "2a6325397302a90f38e84a838a890967eb8043691fe84c1d2cca4ebcd9d284a7"
+        },
+        "authors": [
+            {
+                "affiliation": "Biofisika Institute (CSIC-UPV/EHU)",
+                "orcid": "0000-0002-3076-2618",
+                "name": "Lenka Backová"
+            },
+            {
+                "affiliation": "Biofisika Institute (CSIC-UPV/EHU)",
+                "orcid": "0000-0003-2972-7345",
+                "name": "Svana Rogalla"
+            },
+            {
+                "affiliation": "Biofisika Institute (CSIC-UPV/EHU)",
+                "orcid": "0000-0002-1048-4745",
+                "name": "Guillermo Bengoetxea"
+            },
+            {
+                "affiliation": "Donostia International Physics Center (DIPC)",
+                "orcid": "0000-0002-1109-110X",
+                "name": "Daniel Franco-Barranco",
+                "github_user": "danifranco"
+            },
+            {
+                "affiliation": "Ikerbasque / Biofisika / DIPC / UPV/EHU",
+                "orcid": "0000-0003-0229-5722",
+                "name": "Ignacio Arganda-Carreras",
+                "github_user": "iarganda"
+            },
+            {
+                "affiliation": "Ikerbasque / Biofisika Institute (CSIC-UPV/EHU)",
+                "orcid": "0000-0001-9967-9794",
+                "name": "Jérôme Solon"
+            }
+        ],
+        "cite": [
+            {
+                "text": "Backová et al. Modeling Wound Healing Using Vector Quantized Variational Autoencoders and Transformers. ISBI 2023",
+                "doi": "10.1109/ISBI53787.2023.10230571"
+            },
+            {
+                "text": "Dataset",
+                "doi": "10.5281/zenodo.7660424"
+            }
+        ],
+        "license": "CC-BY-4.0",
+        "maintainers": [
+            {
+                "name": "Daniel Franco-Barranco",
+                "github_user": "danifranco"
+            }
+        ],
+        "tags": [
+            "fluorescence-light-microscopy",
+            "confocal",
+            "drosophila",
+            "embryo",
+            "wound-healing",
+            "myosin",
+            "time-lapse",
+            "2d",
+            "semantic-segmentation"
+        ],
+        "version": "1.0.0",
+        "format_version": "0.3.4",
+        "type": "dataset",
+        "source": "https://zenodo.org/records/7660424/files/Dataset.zip",
+        "uploader": {
+            "email": "danialtza@gmail.com"
+        },
+        "id": "irresistible-falafel",
+        "id_emoji": "🧆"
+    },
+    "rdf_yaml_sha256": "c4c89b05dd9cf57b1a34339b85ce41ec4d9c27d7e495c9d8a633c4b0502100b4",
+    "status": "untested"
+}

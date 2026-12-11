@@ -516,20 +516,21 @@
     },
     "rdf_yaml_sha256": "4c5b05a4fd161408c9217cb006babb2873e21882af02873d2ba6c1dd9d4042b5",
     "scores": {
-        "core_compatibility": 0.5,
+        "core_compatibility": 1.0,
         "metadata_completeness": 0.41237113402061853,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.4780927835051546,
+        "overall_compatibility": 0.6030927835051546,
         "overall_partner_tool_compatibility": 0.0,
         "tool_compatibility": {
             "biapy": 0.0,
-            "bioimageio.core": 0.5,
+            "bioimageio.core": 1.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
             "biapy_3.7.3": 0.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 0.5,
+            "bioimageio.core_0.12.1": 1.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0b1": 0.0,
@@ -1134,6 +1135,317 @@
                 "links": [],
                 "score": 0.5,
                 "status": "failed"
+            },
+            "0.12.1": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": {
+                                "file_name": "rdf.yaml",
+                                "known_files": {
+                                    "box_prompts.npy": "ba0ed84525fc250518f8edd6936f94c7454e6f62685c902aaf085dbd0a8150c7",
+                                    "cover_lm.png": "fa16ac050017cab09507c08fd901117af5dde83adecee9ac7e64a352e7729b76",
+                                    "documentation.md": "542be472d61a5ae61b25530e348445bfe12a6d08576a89c7e16627334ff7268e",
+                                    "embeddings.npy": "7277139387f217d93508df60ce4a336433343d3e6625a1d7943a45c8d8b35640",
+                                    "environment.yaml": "7ec96a4bf24cc28d4145e6e08b33a9e634e84289f847916b41cf126d611eebe6",
+                                    "https://github.com/computational-cell-analytics/micro-sam": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/box_prompts.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/cover_lm.png?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/documentation.md?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/embeddings.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/environment.yaml?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/input.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/mask.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/predictor_adaptor.py?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/scores.npy?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/vit_t.pt?version=v3": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/vit_t_decoder.pt?version=v3": null,
+                                    "input.npy": "81248ee1a4b156b07640d1ca2b3a3c38af712b380331c04f78106d657a6ad057",
+                                    "mask.npy": "649d92ec795100d5c895c7642addf639126a285589bb16c4b860ebbd494ff89c",
+                                    "predictor_adaptor.py": "7dad546ee39511a71d4c3c3365687aa9e4f788b29e6a3535c7b66e7b77bc3f51",
+                                    "scores.npy": "491802c17999056c5ae8374507b4c736bcbce6b4de082a876db91eba8a9d781e",
+                                    "vit_t.pt": "32b92ab64959088878a1cc3e52b9b64aaa0ba4b24c98e9959746d7390bec7b7a",
+                                    "vit_t_decoder.pt": "95279735430ceb97026d5fdd127cf889205f784b0dd9927fe337fb342817ede6"
+                                },
+                                "original_source_name": null,
+                                "perform_io_checks": true,
+                                "root": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files?version=v3",
+                                "update_hashes": false
+                            },
+                            "errors": [],
+                            "loc": [],
+                            "name": "Successfully created `ModelDescr` instance.",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.17",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        1,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        1,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        2,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Created conda environment '41aac0e2e78eed8c1b3fd4a08a8f00531fea09c32a3003f3db7db1e25b38dc89'",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "micro_sam",
+                                    "timm",
+                                    {
+                                        "pip": [
+                                            "git+https://github.com/ChaoningZhang/MobileSAM.git"
+                                        ]
+                                    },
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip"
+                                ],
+                                "name": "sam"
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nInvalidMatchSpec: Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': package name contains invalid characters (/)\n\n",
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output `masks`: all elements agree with expected values. ",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output `scores`: all elements agree with expected values. ",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'embeddings': 110 of 1048576 elements (104.9 ppm) disagree with expected values (tolerance: 0.1%).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 4.25e+00 (= \\|-8.77e-04 - 2.69e-04\\|/\\|2.69e-04 + 1e-6\\|) at {'batch': 0, 'channel': 250, 'y': 51, 'x': 27} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 1.45e-03 (= \\|3.4042671e-02 - 3.5488859e-02\\|) at {'batch': 0, 'channel': 250, 'y': 55, 'x': 14}",
+                                    "severity": 30,
+                                    "type": "bioimageio.core"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Reproduce test outputs from test inputs blockwise (pytorch_state_dict)",
+                            "recommended_env": {
+                                "channels": [
+                                    "conda-forge",
+                                    "nodefaults"
+                                ],
+                                "dependencies": [
+                                    "micro_sam",
+                                    "timm",
+                                    {
+                                        "pip": [
+                                            "git+https://github.com/ChaoningZhang/MobileSAM.git"
+                                        ]
+                                    },
+                                    "conda-forge::bioimageio.core>=0.9.4",
+                                    "pip"
+                                ],
+                                "name": "sam"
+                            },
+                            "saved_conda_compare": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n\nInvalidMatchSpec: Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': Invalid spec 'git+https://github.com/ChaoningZhang/MobileSAM.git': package name contains invalid characters (/)\n\n",
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output `masks`: all elements agree with expected values. ",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output `scores`: all elements agree with expected values. ",
+                                    "severity": 20,
+                                    "type": "bioimageio.core"
+                                },
+                                {
+                                    "loc": [
+                                        "weights",
+                                        "pytorch_state_dict"
+                                    ],
+                                    "msg": "Output 'embeddings': 220 of 2097152 elements (104.9 ppm) disagree with expected values (tolerance: 0.1%).\nMax relative difference not accounted for by absolute tolerance (1.00e-03): 4.25e+00 (= \\|-8.77e-04 - 2.69e-04\\|/\\|2.69e-04 + 1e-6\\|) at {'batch': 0, 'channel': 250, 'y': 51, 'x': 27} \nMax absolute difference not accounted for by relative tolerance (1.00e-03): 1.45e-03 (= \\|3.4042671e-02 - 3.5488859e-02\\|) at {'batch': 0, 'channel': 250, 'y': 55, 'x': 14}",
+                                    "severity": 30,
+                                    "type": "bioimageio.core"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 1",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 2",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.17.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.17",
+                    "id": "faithful-chicken",
+                    "metadata_completeness": 0.41237113402061853,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v3",
+                    "status": "passed",
+                    "traceback": null,
+                    "type": "model",
+                    "version": "1.1",
+                    "warnings": null
+                },
+                "error": null,
+                "links": [
+                    "bioimageio/bioimageio.core"
+                ],
+                "score": 1.0,
+                "status": "passed"
             }
         },
         "ilastik": {
