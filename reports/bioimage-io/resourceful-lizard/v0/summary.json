@@ -462,6 +462,7 @@
             "bioimageio.core_0.10.4": 0.5,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 0.5,
+            "bioimageio.core_0.12.1": 0.5,
             "bioimageio.core_0.9.3": 0.0,
             "bioimageio.core_0.9.4": 0.0,
             "bioimageio.core_0.9.5": 0.5,
@@ -1661,6 +1662,168 @@
                         ]
                     ],
                     "format_version": "0.5.15",
+                    "id": "resourceful-lizard",
+                    "metadata_completeness": 0.4166666666666667,
+                    "name": "bioimageio format validation",
+                    "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+                    "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/rdf.yaml?version=v0",
+                    "status": "valid-format",
+                    "traceback": null,
+                    "type": "model",
+                    "version": "0.1.1",
+                    "warnings": null
+                },
+                "error": "Value error, Error calling function `package_file_descr_serializer`: TypeError: 'index_key' is expected to be an integer or a string, got 'SerializationInfo(include=None, exclude=None, context=None, mode='json', by_alias=False, exclude_unset=True, exclude_defaults=False, exclude_none=False, exclude_computed_fields=False, round_trip=False, serialize_as_any=False)'",
+                "links": [],
+                "score": 0.5,
+                "status": "failed"
+            },
+            "0.12.1": {
+                "badge": null,
+                "details": {
+                    "details": [
+                        {
+                            "context": {
+                                "file_name": "rdf.yaml",
+                                "known_files": {
+                                    "cover.png": "426c1db7d7fe086541aa5ba9bd28029e5d020d36256f3bda4ae01ea6a61d86f2",
+                                    "doc.md": "d0954f4b67aa4ba80fd7d2a5f2234f72bca9d61739e067def03e640c6d393d41",
+                                    "env.yml": "fc7718f12fc9c8d4025a43fec739a8b23a15269a525804930587b00f511846a5",
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/cover.png?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/doc.md?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/env.yml?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/mobile_sam_encoder.pth?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/mobilesam_encoder.py?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/test_input.npy?version=v0": null,
+                                    "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/test_output.npy?version=v0": null,
+                                    "mobile_sam_encoder.pth": "1e0a33e8d0bf617513d3bf822f8dfbe9c582fee6a1aa14f21b3509a69b1ded97",
+                                    "mobilesam_encoder.py": "220e11ebef57b2d46f288f902c8ce6edfbad174f0aac56b4966550fd9b5b51b9",
+                                    "test_input.npy": "e6faad2d74dc69026872342374a6a4e88d79f4da2f116d8918776a1f04aed49e",
+                                    "test_output.npy": "d7a8c237d609d74738830a4445306eea770f8f7fb5b35c32b2a71398965900f6"
+                                },
+                                "original_source_name": null,
+                                "perform_io_checks": true,
+                                "root": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files?version=v0",
+                                "update_hashes": false
+                            },
+                            "errors": [],
+                            "loc": [],
+                            "name": "Successfully created `ModelDescr` instance.",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.17",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "documentation"
+                                    ],
+                                    "msg": "No '# Validation' (sub)section found in source=RelativePath('doc.md') sha256='d0954f4b67aa4ba80fd7d2a5f2234f72bca9d61739e067def03e640c6d393d41'.",
+                                    "severity": 30,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        },
+                        {
+                            "context": null,
+                            "errors": [],
+                            "loc": [
+                                "weights",
+                                "pytorch_state_dict"
+                            ],
+                            "name": "Created conda environment 'a5da52dafabdde7cdd7c07143428e76b22eb95ad536a51113bc0628f90346b5e'",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "passed",
+                            "warnings": []
+                        },
+                        {
+                            "context": null,
+                            "errors": [
+                                {
+                                    "loc": [],
+                                    "msg": "Value error, Error calling function `package_file_descr_serializer`: TypeError: 'index_key' is expected to be an integer or a string, got 'SerializationInfo(include=None, exclude=None, context=None, mode='json', by_alias=False, exclude_unset=True, exclude_defaults=False, exclude_none=False, exclude_computed_fields=False, round_trip=False, serialize_as_any=False)'",
+                                    "traceback_html": "",
+                                    "traceback_md": "",
+                                    "type": "value_error",
+                                    "with_traceback": false
+                                }
+                            ],
+                            "loc": [],
+                            "name": "bioimageio.spec format validation model 0.5.12",
+                            "recommended_env": null,
+                            "saved_conda_compare": null,
+                            "status": "failed",
+                            "warnings": [
+                                {
+                                    "loc": [
+                                        "documentation"
+                                    ],
+                                    "msg": "No '# Validation' (sub)section found in source=RelativePath('doc.md') sha256='d0954f4b67aa4ba80fd7d2a5f2234f72bca9d61739e067def03e640c6d393d41'.",
+                                    "severity": 30,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "inputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                },
+                                {
+                                    "loc": [
+                                        "outputs",
+                                        0,
+                                        "sample_tensor"
+                                    ],
+                                    "msg": "Needs to be filled for FAIR compliance",
+                                    "severity": 35,
+                                    "type": "warning"
+                                }
+                            ]
+                        }
+                    ],
+                    "env": [
+                        [
+                            "bioimageio.spec",
+                            "0.5.17.0",
+                            "",
+                            ""
+                        ]
+                    ],
+                    "format_version": "0.5.17",
                     "id": "resourceful-lizard",
                     "metadata_completeness": 0.4166666666666667,
                     "name": "bioimageio format validation",
