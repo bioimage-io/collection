@@ -528,6 +528,64 @@
                         "CAREamics",
                         "careamics"
                     ]
+                },
+                {
+                    "background_image": "static/img/zoo-background.svg",
+                    "contact": [
+                        {
+                            "affiliation": [
+                                {
+                                    "name": "University of Lausanne",
+                                    "url": "https://www.unil.ch"
+                                }
+                            ],
+                            "email": "nicola.trozzi@unil.ch",
+                            "github": "nicolatrozzi",
+                            "name": "Nicola Trozzi"
+                        },
+                        {
+                            "affiliation": [
+                                {
+                                    "name": "John Innes Centre",
+                                    "url": "https://www.jic.ac.uk"
+                                }
+                            ],
+                            "email": "Richard.Smith@jic.ac.uk",
+                            "name": "Richard S. Smith"
+                        },
+                        {
+                            "affiliation": [
+                                {
+                                    "name": "John Innes Centre",
+                                    "url": "https://www.jic.ac.uk"
+                                }
+                            ],
+                            "email": "Brendan.Lane@jic.ac.uk",
+                            "name": "Brendan Lane"
+                        }
+                    ],
+                    "default_type": "model",
+                    "docs": "https://morphographx.org/software/",
+                    "explore_button_text": "Start Exploring",
+                    "icon": "https://morphographx.org/wp-content/uploads/2020/12/cropped-icon-256.png",
+                    "id": "morphographx",
+                    "logo": "https://morphographx.org/wp-content/uploads/2020/12/cropped-icon-256.png",
+                    "name": "MorphoGraphX",
+                    "resource_types": [
+                        "model",
+                        "application"
+                    ],
+                    "splash_feature_list": [
+                        "Run compatible 2D, 3D, slice-wise, and multichannel TorchScript and ONNX CNN models via the MX-CNN add-on",
+                        "Import, edit, and export BioImage.IO YAML model metadata directly inside MorphoGraphX",
+                        "Connect CNN boundary and nuclei predictions to 3D instance segmentation, curation, and tissue quantification"
+                    ],
+                    "splash_subtitle": "Open-source platform for 3D and 4D microscopy visualization, CNN-assisted segmentation (MX-CNN), interactive curation, and quantitative tissue analysis",
+                    "splash_title": "MorphoGraphX",
+                    "tags": [
+                        "morphographx",
+                        "mx-cnn"
+                    ]
                 }
             ]
         },
