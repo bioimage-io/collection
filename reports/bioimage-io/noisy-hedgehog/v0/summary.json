@@ -157,13 +157,14 @@
         "core_compatibility": 0.5,
         "metadata_completeness": 0.6666666666666666,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.7,
-        "overall_partner_tool_compatibility": 0.6333333333333333,
+        "overall_compatibility": 0.7833333333333333,
+        "overall_partner_tool_compatibility": 0.9666666666666667,
         "tool_compatibility": {
             "biapy": 0.0,
             "bioimageio.core": 0.5,
             "careamics": 0.0,
             "deepimagej": 0.9,
+            "eosc": 1.0,
             "ilastik": 1.0
         },
         "tool_compatibility_version_specific": {
@@ -178,7 +179,9 @@
             "careamics_0.3.2": 0.0,
             "careamics_0.3.3": 0.0,
             "careamics_0.3.4": 0.0,
+            "careamics_0.3.5": 0.0,
             "deepimagej_3.2.0-snapshot": 1.0,
+            "eosc_0.0.1": 1.0,
             "ilastik_1.4.1.post1": 1.0,
             "ilastik_1.4.2": 1.0,
             "ilastik_1.5.0a1": 1.0,
@@ -765,6 +768,16 @@
                 "links": [],
                 "score": 0.0,
                 "status": "not-applicable"
+            },
+            "0.3.5": {
+                "badge": null,
+                "details": [
+                    "CAREamics compatibility check does not support `bioimageio.spec.v0.4` model desciptions."
+                ],
+                "error": null,
+                "links": [],
+                "score": 0.0,
+                "status": "not-applicable"
             }
         },
         "deepimagej": {
@@ -775,6 +788,16 @@
                 "links": [
                     "deepimagej/deepimagej"
                 ],
+                "score": 1.0,
+                "status": "passed"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Model is listed as AI4EOSC compatible in https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json. ",
+                "error": null,
+                "links": [],
                 "score": 1.0,
                 "status": "passed"
             }

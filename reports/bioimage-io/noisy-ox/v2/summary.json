@@ -491,6 +491,7 @@
         "tool_compatibility": {
             "biapy": 0.0,
             "bioimageio.core": 0.0,
+            "eosc": 0.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
@@ -498,6 +499,7 @@
             "bioimageio.core_0.11.0": 0.0,
             "bioimageio.core_0.12.0": 0.0,
             "bioimageio.core_0.12.1": 0.0,
+            "eosc_0.0.1": 0.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0b1": 0.0,
@@ -662,6 +664,16 @@
                     "warnings": null
                 },
                 "error": "Fetched content of https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/vit_b_decoder.pt?version=v2 has unexpected digest c2aa303450badce871192bdca5b872395b123c51016ece98a547c8a67677b797 (Expected 27d20a07a97b1281a6a1b5ebc0ad86b4a91812570469120bf03a9c4ed0513095).",
+                "links": [],
+                "score": 0.0,
+                "status": "failed"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Model is not listed in either https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json or https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json. ",
+                "error": "Model version and RDF SHA-256 are not listed as AI4EOSC compatibile.",
                 "links": [],
                 "score": 0.0,
                 "status": "failed"
