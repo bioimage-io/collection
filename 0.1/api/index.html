@@ -1377,6 +1377,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#backoffice.check_compatibility.check_tool_compatibility(overwrite)" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <code class="doc-symbol doc-symbol-toc doc-symbol-parameter"></code>&nbsp;overwrite
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -6015,13 +6026,14 @@
     <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(tool_version)">tool_version</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
     <span class="o">*</span><span class="p">,</span>
     <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(index_path)">index_path</a></span><span class="p">:</span> <span class="n"><span title="pathlib.Path">Path</span></span> <span class="o">=</span> <span class="n"><span title="pathlib.Path">Path</span></span><span class="p">(</span><span class="s2">"index.json"</span><span class="p">),</span>
-    <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(check_tool_compatibility_impl)">check_tool_compatibility_impl</a></span><span class="p">:</span> <span class="n"><span title="typing.Callable">Callable</span></span><span class="p">[</span>
+    <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(check_tool_compatibility_impl)">check_tool_compatibility_impl</a></span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[</span>
         <span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemId">ItemId</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemVersion">ItemVersion</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Url">Url</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Sha256">Sha256</a></span><span class="p">],</span>
         <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.compatibility.ToolCompatibilityReport">ToolCompatibilityReport</a></span>
         <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.ToolCompatibilityReportDict">ToolCompatibilityReportDict</a></span><span class="p">,</span>
     <span class="p">],</span>
     <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(applicable_types)">applicable_types</a></span><span class="p">:</span> <span class="n"><span title="set">set</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span>
     <span class="n"><span title="backoffice.check_compatibility.check_tool_compatibility(id_startswith)">id_startswith</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">""</span><span class="p">,</span>
+    <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.check_tool_compatibility(overwrite)">overwrite</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">)</span>
 </code></pre></div>
 
@@ -6060,7 +6072,7 @@
         </li>
         <li class="doc-section-item field-body">
 <h4 id="backoffice.check_compatibility.check_tool_compatibility(check_tool_compatibility_impl)" class="doc doc-heading doc-heading-parameter">              <b><code>check_tool_compatibility_impl</code></b>
-<a href="#backoffice.check_compatibility.check_tool_compatibility(check_tool_compatibility_impl)" class="headerlink" title="Permanent link">¤</a></h4>              (<code><span title="typing.Callable">Callable</span>[[<a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemId">ItemId</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemVersion">ItemVersion</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Url">Url</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Sha256">Sha256</a>], <a class="autorefs autorefs-internal" href="#backoffice.compatibility.ToolCompatibilityReport">ToolCompatibilityReport</a> | <a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.ToolCompatibilityReportDict">ToolCompatibilityReportDict</a>]</code>)
+<a href="#backoffice.check_compatibility.check_tool_compatibility(check_tool_compatibility_impl)" class="headerlink" title="Permanent link">¤</a></h4>              (<code><span title="collections.abc.Callable">Callable</span>[[<a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemId">ItemId</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.ItemVersion">ItemVersion</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Url">Url</a>, <a class="autorefs autorefs-internal" href="#backoffice.check_compatibility.Sha256">Sha256</a>], <a class="autorefs autorefs-internal" href="#backoffice.compatibility.ToolCompatibilityReport">ToolCompatibilityReport</a> | <a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.ToolCompatibilityReportDict">ToolCompatibilityReportDict</a>]</code>)
           –
           <div class="doc-md-description">
             <p>Function accepting two positional arguments:
@@ -6077,14 +6089,23 @@ And returning a compatibility report.</p>
 <strong>check_tool_compatibility_impl</strong> is applicable to.</p>
           </div>
         </li>
+        <li class="doc-section-item field-body">
+<h4 id="backoffice.check_compatibility.check_tool_compatibility(overwrite)" class="doc doc-heading doc-heading-parameter">              <b><code>overwrite</code></b>
+<a href="#backoffice.check_compatibility.check_tool_compatibility(overwrite)" class="headerlink" title="Permanent link">¤</a></h4>              (<code><span title="bool">bool</span></code>, default:
+                  <code>False</code>
+)
+          –
+          <div class="doc-md-description">
+            <p>Refresh existing reports, e.g. when importing external results.</p>
+          </div>
+        </li>
     </ul>
 
           
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>src/backoffice/check_compatibility.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 33</span>
-<span class="normal"> 34</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 34</span>
 <span class="normal"> 35</span>
 <span class="normal"> 36</span>
 <span class="normal"> 37</span>
@@ -6174,7 +6195,10 @@ And returning a compatibility report.</p>
 <span class="normal">121</span>
 <span class="normal">122</span>
 <span class="normal">123</span>
-<span class="normal">124</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">check_tool_compatibility</span><span class="p">(</span>
+<span class="normal">124</span>
+<span class="normal">125</span>
+<span class="normal">126</span>
+<span class="normal">127</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">check_tool_compatibility</span><span class="p">(</span>
     <span class="n">tool_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
     <span class="n">tool_version</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
     <span class="o">*</span><span class="p">,</span>
@@ -6185,6 +6209,7 @@ And returning a compatibility report.</p>
     <span class="p">],</span>
     <span class="n">applicable_types</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span>
     <span class="n">id_startswith</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span><span class="p">,</span>
+    <span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">):</span>
 <span class="w">    </span><span class="sd">"""helper to implement tool compatibility checks</span>
 
@@ -6198,6 +6223,7 @@ And returning a compatibility report.</p>
 <span class="sd">            And returning a compatibility report.</span>
 <span class="sd">        applicable_types: Set of resource types</span>
 <span class="sd">            **check_tool_compatibility_impl** is applicable to.</span>
+<span class="sd">        overwrite: Refresh existing reports, e.g. when importing external results.</span>
 <span class="sd">    """</span>
     <span class="k">with</span> <span class="n">index_path</span><span class="o">.</span><span class="n">open</span><span class="p">()</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
         <span class="n">items</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">f</span><span class="p">)[</span><span class="s2">"items"</span><span class="p">]</span>
@@ -6220,7 +6246,7 @@ And returning a compatibility report.</p>
             <span class="n">report_path</span> <span class="o">=</span> <span class="n">get_tool_report_path</span><span class="p">(</span>
                 <span class="n">item</span><span class="p">[</span><span class="s2">"id"</span><span class="p">],</span> <span class="n">version</span><span class="p">[</span><span class="s2">"version"</span><span class="p">],</span> <span class="n">tool_name</span><span class="p">,</span> <span class="n">tool_version</span>
             <span class="p">)</span>
-            <span class="k">if</span> <span class="n">report_path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">report_path</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">overwrite</span><span class="p">:</span>
                 <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"found existing report at </span><span class="si">{}</span><span class="s2">"</span><span class="p">,</span> <span class="n">report_path</span><span class="p">)</span>
                 <span class="k">continue</span>
 
@@ -7085,7 +7111,8 @@ Note:
 <span class="w">          </span><span class="s2">"deepimagej"</span><span class="p">,</span>
 <span class="w">          </span><span class="s2">"icy"</span><span class="p">,</span>
 <span class="w">          </span><span class="s2">"biapy"</span><span class="p">,</span>
-<span class="w">          </span><span class="s2">"careamics"</span>
+<span class="w">          </span><span class="s2">"careamics"</span><span class="p">,</span>
+<span class="w">          </span><span class="s2">"eosc"</span>
 <span class="w">        </span><span class="p">]</span>
 <span class="w">      </span><span class="p">},</span>
 <span class="w">      </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tests"</span><span class="p">,</span>
@@ -8077,7 +8104,8 @@ in the bioimageio collection for a version specific tool.</p>
 <span class="w">        </span><span class="s2">"deepimagej"</span><span class="p">,</span>
 <span class="w">        </span><span class="s2">"icy"</span><span class="p">,</span>
 <span class="w">        </span><span class="s2">"biapy"</span><span class="p">,</span>
-<span class="w">        </span><span class="s2">"careamics"</span>
+<span class="w">        </span><span class="s2">"careamics"</span><span class="p">,</span>
+<span class="w">        </span><span class="s2">"eosc"</span>
 <span class="w">      </span><span class="p">],</span>
 <span class="w">      </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tool"</span><span class="p">,</span>
 <span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span>
@@ -8736,6 +8764,7 @@ in the bioimageio collection for a version specific tool.</p>
     <span class="s2">"icy"</span><span class="p">,</span>
     <span class="s2">"biapy"</span><span class="p">,</span>
     <span class="s2">"careamics"</span><span class="p">,</span>
+    <span class="s2">"eosc"</span><span class="p">,</span>
 <span class="p">)</span>
 </code></pre></div>
 
@@ -8782,8 +8811,13 @@ in the bioimageio collection for a version specific tool.</p>
   </span>
 
 <a href="#backoffice.compatibility_pure.PartnerToolName" class="headerlink" title="Permanent link">¤</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">PartnerToolName</span> <span class="o">=</span> <span class="n"><span title="typing_extensions.Literal">Literal</span></span><span class="p">[</span>
-    <span class="s2">"ilastik"</span><span class="p">,</span> <span class="s2">"deepimagej"</span><span class="p">,</span> <span class="s2">"icy"</span><span class="p">,</span> <span class="s2">"biapy"</span><span class="p">,</span> <span class="s2">"careamics"</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">PartnerToolName</span> <span class="o">=</span> <span class="n"><span title="typing.Literal">Literal</span></span><span class="p">[</span>
+    <span class="s2">"ilastik"</span><span class="p">,</span>
+    <span class="s2">"deepimagej"</span><span class="p">,</span>
+    <span class="s2">"icy"</span><span class="p">,</span>
+    <span class="s2">"biapy"</span><span class="p">,</span>
+    <span class="s2">"careamics"</span><span class="p">,</span>
+    <span class="s2">"eosc"</span><span class="p">,</span>
 <span class="p">]</span>
 </code></pre></div>
 
@@ -8853,7 +8887,7 @@ in the bioimageio collection for a version specific tool.</p>
   </span>
 
 <a href="#backoffice.compatibility_pure.ToolName" class="headerlink" title="Permanent link">¤</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">ToolName</span> <span class="o">=</span> <span class="n"><span title="typing_extensions.Literal">Literal</span></span><span class="p">[</span><span class="s1">'bioimageio.core'</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.PartnerToolName">PartnerToolName</a></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">ToolName</span> <span class="o">=</span> <span class="n"><span title="typing.Literal">Literal</span></span><span class="p">[</span><span class="s1">'bioimageio.core'</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.PartnerToolName">PartnerToolName</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -9234,7 +9268,7 @@ in the bioimageio collection for a version specific tool.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><a class="autorefs autorefs-internal" href="#backoffice.compatibility_pure.ToolCompatibilityReportDict.status">status</a></code></b>
-              (<code><span title="typing_extensions.Literal">Literal</span>[&#39;passed&#39;, &#39;failed&#39;, &#39;not-applicable&#39;]</code>)
+              (<code><span title="typing.Literal">Literal</span>[&#39;passed&#39;, &#39;failed&#39;, &#39;not-applicable&#39;]</code>)
           –
           <div class="doc-md-description">
             <p>status of this tool for this resource</p>
@@ -9366,7 +9400,7 @@ in the bioimageio collection for a version specific tool.</p>
   </span>
 
 <a href="#backoffice.compatibility_pure.ToolCompatibilityReportDict.status" class="headerlink" title="Permanent link">¤</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">status</span><span class="p">:</span> <span class="n"><span title="typing_extensions.Literal">Literal</span></span><span class="p">[</span><span class="s1">'passed'</span><span class="p">,</span> <span class="s1">'failed'</span><span class="p">,</span> <span class="s1">'not-applicable'</span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span class="n">status</span><span class="p">:</span> <span class="n"><span title="typing.Literal">Literal</span></span><span class="p">[</span><span class="s1">'passed'</span><span class="p">,</span> <span class="s1">'failed'</span><span class="p">,</span> <span class="s1">'not-applicable'</span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
