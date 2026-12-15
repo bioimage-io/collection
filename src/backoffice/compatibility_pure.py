@@ -5,9 +5,9 @@ Usable when installing backoffice without dependencies."""
 from __future__ import annotations
 
 from collections.abc import Sequence
-from typing import Any
+from typing import Any, Literal
 
-from typing_extensions import Literal, TypedDict
+from typing_extensions import TypedDict
 
 PartnerToolName = Literal[
     "ilastik",
@@ -15,6 +15,7 @@ PartnerToolName = Literal[
     "icy",
     "biapy",
     "careamics",
+    "eosc",
 ]
 ToolName = Literal["bioimageio.core", PartnerToolName]
 
@@ -24,6 +25,7 @@ PARTNER_TOOL_NAMES = (
     "icy",
     "biapy",
     "careamics",
+    "eosc",
 )
 TOOL_NAMES = ("bioimageio.core", *PARTNER_TOOL_NAMES)
 ToolNameVersioned = str

@@ -2,7 +2,7 @@
 name = "backoffice"
 description = "backoffice to control bioimage.io collection"
 authors = [{ name = "Fynn Beuttenmüller", email = "thefynnbe@gmail.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 readme = "README.md"
 dependencies = [
     "httpx",
@@ -16,7 +16,6 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -61,7 +60,7 @@ ignore = ["BLE001"]
 [tool.pyright]
 include = ["src", "tests"]
 pythonPlatform = "All"
-pythonVersion = "3.9"
+pythonVersion = "3.10"
 reportIncompatibleMethodOverride = true
 reportMissingSuperCall = "error"
 reportMissingTypeArgument = true
@@ -78,6 +77,7 @@ useLibraryCodeForTypes = true
 [tool.pytest.ini_options]
 addopts = "--capture=no --failed-first"
 testpaths = ["tests"]
+pythonpath = ["."]
 
 [project.urls]
 "Bug Reports" = "https://github.com/bioimage-io/collection/issues"
