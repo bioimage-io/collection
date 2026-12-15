@@ -65,7 +65,8 @@ jobs:
     secrets: inherit
   deepimagej:
     needs: index
-    if: needs.index.outputs.cache-hit != 'true' || contains(github.event.inputs.rerun, 'all') || contains(github.event.inputs.rerun, 'deepimagej')
+    # if: needs.index.outputs.cache-hit != 'true' || contains(github.event.inputs.rerun, 'all') || contains(github.event.inputs.rerun, 'deepimagej')
+    if: contains(github.event.inputs.rerun, 'deepimagej') # TODO: reenable regular deepimagej checks after update
     uses: ./.github/workflows/check_compatibility_deepimagej.yaml
     with:
       recompute-reports-pattern: ${{ inputs.recompute-reports-pattern }}
