@@ -5,9 +5,9 @@ Usable when installing backoffice without dependencies."""
 from __future__ import annotations
 
 from collections.abc import Sequence
-from typing import Any
+from typing import Any, Literal
 
-from typing_extensions import Literal, TypedDict
+from typing_extensions import TypedDict
 
 PartnerToolName = Literal[
     "ilastik",
