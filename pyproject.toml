@@ -78,6 +78,7 @@ useLibraryCodeForTypes = true
 [tool.pytest.ini_options]
 addopts = "--capture=no --failed-first"
 testpaths = ["tests"]
+pythonpath = ["."]
 
 [project.urls]
 "Bug Reports" = "https://github.com/bioimage-io/collection/issues"
