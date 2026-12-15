@@ -37,7 +37,7 @@ jobs:
             python=3.10
             numpy
             pip
-      - run: pip install careamics
+      - run: pip install careamics "pydantic<2.14" # TODO: remove pydantic pin once careamics>0.3.5
       - name: Install backoffice
         run: pip install .
       - run: python scripts/check_compatibility_careamics.py
