@@ -65,6 +65,9 @@ def check_tool_compatibility(
     ]
     print(f"found {len(filtered_items)} starting with '{id_startswith}'")
 
+    processed = 0
+    limit_reached = False
+    disk_full = False
     for item in tqdm(filtered_items):
         for version in item["versions"]:
             rdf_url = version["source"]
@@ -101,6 +104,21 @@ def check_tool_compatibility(
                         report_data, f, indent=4, sort_keys=True, ensure_ascii=False
                     )
 
+                processed += 1
+
+            if processed >= 100:
+                limit_reached = True
+                break
+
             _total, _used, free = shutil.disk_usage(".")
             if free < 7_000_000_000:
-                raise RuntimeError("less than 7GB disk space left, stopping now")
+                disk_full = True
+                break
+
+        if disk_full:
+            print("less than 7GB disk space left, stopping now")
+            break
+
+        if limit_reached:
+            print("processed items limit reached, stopping now")
+            break
