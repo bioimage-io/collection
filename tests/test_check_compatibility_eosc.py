@@ -13,6 +13,7 @@ from backoffice.compatibility import (
 from scripts.check_compatibility_eosc import (
     LOADER_URL,
     RESULTS_URL,
+    IncompatibleModel,
     check_compatibility_eosc,
     check_compatibility_eosc_impl,
 )
@@ -36,6 +37,18 @@ def test_eosc_matches_exact_resource(
         "https://example.com/rdf.yaml",
         sha256,
         compatible_models={("bioimage-io/example", "v1", "a" * 64)},
+        incompatible_models={
+            ("bioimage-io/example", "v0", "b" * 64): IncompatibleModel(
+                status="failed",
+                stage="filter",
+                reason="Model version is not compatible with AI4EOSC.",
+                checked="2024-01-01",
+                loader_version="0.0.1",
+                version="v0",
+                source="https://example.com/rdf.yaml",
+                sha256="b" * 64,
+            ),
+        },
     )
     assert report.status == expected
     assert report.score == (1.0 if expected == "passed" else 0.0)
