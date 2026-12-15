@@ -11,6 +11,7 @@ from backoffice.compatibility import (
     ToolCompatibilityReportWithToolInfo,
 )
 from scripts.check_compatibility_eosc import (
+    FAILED_RESULTS_URL,
     LOADER_URL,
     RESULTS_URL,
     IncompatibleModel,
@@ -93,6 +94,7 @@ def test_eosc_import_and_refresh(eosc_reports: Path, respx_mock: MockRouter):
             }
         },
     )
+    _ = respx_mock.get(FAILED_RESULTS_URL).respond(200, json={})
 
     check_compatibility_eosc()
 
