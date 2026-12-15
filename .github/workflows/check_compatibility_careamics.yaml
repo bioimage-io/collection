@@ -30,6 +30,8 @@ jobs:
             channels:
               - conda-forge
               - pytorch
+            plugins:
+              anaconda_telemetry: false
           create-args: >-
             pytorch
             torchvision

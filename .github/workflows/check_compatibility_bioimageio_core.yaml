@@ -22,6 +22,8 @@ jobs:
           channels: conda-forge
           conda-remove-defaults: 'true'
           activate-environment: 'core'
+      - run: conda remove --name base conda-anaconda-telemetry
+        shell: bash -el {0}
       - name: Install bioimageio.core and backoffice
         shell: bash -el {0}
         run: pip install . bioimageio.core[dev]
