@@ -1,0 +1,10 @@
+{
+    "badge": null,
+    "details": "Model is not listed in either https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json or https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json. ",
+    "error": "Model version and RDF SHA-256 are not listed as AI4EOSC compatibile.",
+    "links": [],
+    "score": 0.0,
+    "status": "failed",
+    "tool": "eosc",
+    "tool_version": "0.0.1"
+}
