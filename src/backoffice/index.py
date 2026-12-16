@@ -44,7 +44,7 @@ class ResponseItemVersion(Node, frozen=True):
 
 class IndexItemVersion(Node, frozen=True):
     version: str
-    comment: str | None
+    comment: str | None = None
     created_at: datetime
     source: str
     sha256: str
@@ -168,6 +168,24 @@ def create_index() -> Index:
                     item,
                     str(e),
                 )
+
+        index_of_curated_url = "https://raw.githubusercontent.com/bioimage-io/curated/refs/heads/main/index.json"
+        try:
+            r = httpx.get(
+                index_of_curated_url,
+                follow_redirects=True,
+                timeout=settings.http_timeout,
+            )
+            _ = r.raise_for_status()
+            index_of_curated = Index.model_validate_json(r.content)
+
+            index_items.extend(index_of_curated.items)
+        except Exception as e:
+            logger.error(
+                "Error fetching curated models from {}: {}. Skipping curated models.",
+                index_of_curated_url,
+                str(e),
+            )
 
         count_per_type = defaultdict[str, int](int)
         for item in index_items:
