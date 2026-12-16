@@ -491,6 +491,7 @@
             "biapy": 0.0,
             "bioimageio.core": 0.5,
             "careamics": 0.0,
+            "eosc": 0.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
@@ -501,6 +502,8 @@
             "bioimageio.core_0.12.0": 0.0,
             "bioimageio.core_0.12.1": 0.5,
             "careamics_0.3.4": 0.0,
+            "careamics_0.3.5": 0.0,
+            "eosc_0.0.1": 0.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0a3": 0.0,
@@ -1085,6 +1088,24 @@
                 "links": [],
                 "score": 0.0,
                 "status": "not-applicable"
+            },
+            "0.3.5": {
+                "badge": null,
+                "details": "'Model' resource not tagged with 'CAREamics' or 'careamics'.",
+                "error": null,
+                "links": [],
+                "score": 0.0,
+                "status": "not-applicable"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Model is not listed in either https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json or https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json. ",
+                "error": "Model version and RDF SHA-256 are not listed as AI4EOSC compatibile.",
+                "links": [],
+                "score": 0.0,
+                "status": "failed"
             }
         },
         "ilastik": {

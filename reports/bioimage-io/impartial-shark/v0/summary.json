@@ -205,6 +205,7 @@
             "bioimageio.core": 0.5,
             "careamics": 0.0,
             "deepimagej": 0.0,
+            "eosc": 0.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
@@ -233,8 +234,10 @@
             "careamics_0.3.2": 0.0,
             "careamics_0.3.3": 0.0,
             "careamics_0.3.4": 0.0,
+            "careamics_0.3.5": 0.0,
             "deepimagej_3.1.0-snapshot": 0.0,
             "deepimagej_3.2.0-snapshot": 0.0,
+            "eosc_0.0.1": 0.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.4.2b10": 0.0,
@@ -1092,6 +1095,16 @@
                 "links": [],
                 "score": 0.0,
                 "status": "not-applicable"
+            },
+            "0.3.5": {
+                "badge": null,
+                "details": [
+                    "CAREamics compatibility check does not support `bioimageio.spec.v0.4` model desciptions."
+                ],
+                "error": null,
+                "links": [],
+                "score": 0.0,
+                "status": "not-applicable"
             }
         },
         "deepimagej": {
@@ -1114,6 +1127,16 @@
                 ],
                 "score": 0.0,
                 "status": "failed"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Filtered out/failed in stage: filter\nLast checked on 2026-12-15\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
+                "error": "TensorFlow model whose BioImage.IO inference check is 'failed' (see https://hypha.aicell.io/bioimage-io/artifacts/test-report-impartial-shark/files/published/test_report.json)",
+                "links": [],
+                "score": 0.0,
+                "status": "not-applicable"
             }
         },
         "ilastik": {
