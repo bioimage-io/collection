@@ -1,0 +1,344 @@
+{
+    "rdf_content": {
+        "type": "model",
+        "format_version": "0.5.4",
+        "name": "MorphoGraphX 3D Plant Cell Boundaries (BoundariesLight)",
+        "description": "Lightweight 3D attention U-Net for semantic segmentation of plant cell wall boundaries in confocal stacks (~0.5 um voxel spacing), built for MorphoGraphX (MX-CNN) and BioImage.IO.",
+        "authors": [
+            {
+                "name": "Nicola Trozzi",
+                "affiliation": "University of Lausanne",
+                "orcid": "0000-0003-3951-6533",
+                "github_user": "nicolatrozzi"
+            },
+            {
+                "name": "Gerrit T.S. Beemster",
+                "affiliation": "University of Antwerp",
+                "orcid": "0000-0001-6014-053X"
+            },
+            {
+                "name": "Brendan Lane",
+                "affiliation": "John Innes Centre",
+                "orcid": "0000-0002-1492-3864"
+            },
+            {
+                "name": "Mateusz Majda",
+                "affiliation": "University of Lausanne",
+                "orcid": "0000-0003-3405-2901"
+            },
+            {
+                "name": "Richard S. Smith",
+                "affiliation": "John Innes Centre",
+                "orcid": "0000-0001-9220-0787"
+            }
+        ],
+        "cite": [
+            {
+                "text": "Strauss et al. (2022) MorphoGraphX 2.0, eLife 11:e72601",
+                "doi": "10.7554/eLife.72601"
+            },
+            {
+                "doi": "10.1126/science.1213100",
+                "text": "Kierzkowski et al. 2012"
+            },
+            {
+                "doi": "10.1073/pnas.1616768113",
+                "text": "Willis et al. 2016"
+            },
+            {
+                "doi": "10.7554/eLife.63262",
+                "text": "Vijayan et al. 2021"
+            }
+        ],
+        "license": "CC-BY-4.0",
+        "tags": [
+            "morphographx",
+            "mx-cnn",
+            "3d",
+            "cell-boundaries",
+            "semantic-segmentation",
+            "plant",
+            "confocal",
+            "unet"
+        ],
+        "timestamp": "2026-09-14T23:33:03+02:00",
+        "documentation": {
+            "source": "README.md",
+            "sha256": "65f78c2e9b75365daeb8a7cc5fc64c38108ffe1ac4f0721413242a85cbcfb3c3"
+        },
+        "covers": [
+            {
+                "sha256": "2b8ef3d6cc18e1066598b0b22630b56e47d11a65af0345b4992d6228241db819",
+                "source": "cover.png"
+            }
+        ],
+        "inputs": [
+            {
+                "axes": [
+                    {
+                        "type": "batch",
+                        "size": 1
+                    },
+                    {
+                        "channel_names": [
+                            "raw"
+                        ],
+                        "type": "channel"
+                    },
+                    {
+                        "id": "z",
+                        "scale": 0.5113061600261264,
+                        "size": {
+                            "min": 24,
+                            "step": 8
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    },
+                    {
+                        "id": "y",
+                        "scale": 0.4677953350613689,
+                        "size": {
+                            "min": 24,
+                            "step": 8
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    },
+                    {
+                        "id": "x",
+                        "scale": 0.46779533401567336,
+                        "size": {
+                            "min": 24,
+                            "step": 8
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    }
+                ],
+                "data": {
+                    "type": "float32"
+                },
+                "description": "Raw intensity, one channel.",
+                "id": "raw",
+                "preprocessing": [
+                    {
+                        "id": "zero_mean_unit_variance",
+                        "kwargs": {
+                            "axes": [
+                                "z",
+                                "y",
+                                "x"
+                            ]
+                        }
+                    }
+                ],
+                "sample_tensor": {
+                    "sha256": "70c4ed1206a4fab61f665f654a2b82beca9a1a58020919a0f198427878f8c652",
+                    "source": "sample_input.tif"
+                },
+                "test_tensor": {
+                    "sha256": "3cc941662ae1846703adb46f0bd35dfd924046cb503778f356d71a5cf906a603",
+                    "source": "test_input.npy"
+                }
+            }
+        ],
+        "outputs": [
+            {
+                "axes": [
+                    {
+                        "type": "batch",
+                        "size": 1
+                    },
+                    {
+                        "channel_names": [
+                            "boundary"
+                        ],
+                        "type": "channel"
+                    },
+                    {
+                        "halo": 8,
+                        "id": "z",
+                        "scale": 0.5113061600261264,
+                        "size": {
+                            "axis_id": "z",
+                            "tensor_id": "raw"
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    },
+                    {
+                        "halo": 8,
+                        "id": "y",
+                        "scale": 0.4677953350613689,
+                        "size": {
+                            "axis_id": "y",
+                            "tensor_id": "raw"
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    },
+                    {
+                        "halo": 8,
+                        "id": "x",
+                        "scale": 0.46779533401567336,
+                        "size": {
+                            "axis_id": "x",
+                            "tensor_id": "raw"
+                        },
+                        "type": "space",
+                        "unit": "micrometer"
+                    }
+                ],
+                "data": {
+                    "type": "float32"
+                },
+                "description": "Cell wall boundary probability in [0, 1].",
+                "id": "probability",
+                "sample_tensor": {
+                    "sha256": "4d5728587c29e569530fb28821d65a2b50792d430ad41cb9900dad873ac81200",
+                    "source": "sample_output.tif"
+                },
+                "test_tensor": {
+                    "sha256": "7561dd28ca2368f8cbd0e585c3e9440ab5c349cd0a282b41ec56d12d4ffb65e2",
+                    "source": "test_output.npy"
+                }
+            }
+        ],
+        "weights": {
+            "onnx": {
+                "opset_version": 17,
+                "parent": "torchscript",
+                "sha256": "a38a231a5ccfcf8210705625f14c7e98a13d2804d804c4a6134014d004960b74",
+                "source": "BoundariesLight.onnx"
+            },
+            "torchscript": {
+                "pytorch_version": "2.6.0",
+                "sha256": "f3c6288dfd8c161a63631fa82315909a84a70c024e74dc6d88b615bc714329f2",
+                "source": "BoundariesLight.pt"
+            }
+        },
+        "config": {
+            "mxcnn": {
+                "all_hparams": {
+                    "batch_size": 2,
+                    "boundary_pos_weight": 15,
+                    "boundary_sigma": 0,
+                    "checkpoint_dir": "checkpoints",
+                    "cldice_iter": 5,
+                    "cldice_weight": 0.3,
+                    "dim": "3d",
+                    "distributed_backend": "auto",
+                    "dog_p": 0,
+                    "epochs": 1000,
+                    "feat_channels": 16,
+                    "focal_gamma": 1.5,
+                    "git_commit": "",
+                    "image_group": "data/Image",
+                    "in_channels": 1,
+                    "input_norm": "znorm",
+                    "invert_p": 0.5,
+                    "label_group": "data/Labels",
+                    "labeled_threshold": 0.15,
+                    "learning_rate": 0.001,
+                    "log_path": "tensorboard",
+                    "log_slice": 20,
+                    "model": "attention",
+                    "n_log_images": 9,
+                    "nuclei_pos_weight": 3,
+                    "num_workers": 16,
+                    "output_path": "checkpoint",
+                    "patch_size": [
+                        128,
+                        128,
+                        128
+                    ],
+                    "patches_per_epoch": 400,
+                    "pin_memory": true,
+                    "precision": "32-true",
+                    "prefetch_factor": 2,
+                    "resume": true,
+                    "resume_checkpoint": "checkpoint/last.ckpt",
+                    "resume_lr": 0,
+                    "sample_weighting": "directory",
+                    "sanity_val_steps": 0,
+                    "software": "mxcnn",
+                    "task": "boundary",
+                    "test_exclude": [],
+                    "test_path": [
+                        "test/"
+                    ],
+                    "train_cmd": "python train.py --model attention --task boundary --dim 3d --train_path data/DownSampled/Kierzkowski2012/train data/DownSampled/Willis2016/train --val_path data/DownSampled/Kierzkowski2012/val data/DownSampled/Willis2016/val --train_exclude data/DownSampled/Vijayan2021/train --val_exclude data/DownSampled/Vijayan2021/val --feat_channels 16 --patch_size 128 128 128 --cldice_weight 0.3 --boundary_pos_weight 15 --focal_gamma 1.5 --invert_p 0.5 --labeled_threshold 0.15 --patches_per_epoch 400 --batch_size 2 --num_workers 16 --prefetch_factor 2 --pin_memory --precision 32-true --epochs 1000 --resume_checkpoint checkpoint/last.ckpt --output_path checkpoint --log_path tensorboard",
+                    "train_date": "2026-09-14T23:33:03+02:00",
+                    "train_exclude": [
+                        "data/DownSampled/Vijayan2021/train"
+                    ],
+                    "train_path": [
+                        "data/DownSampled/Kierzkowski2012/train",
+                        "data/DownSampled/Willis2016/train"
+                    ],
+                    "use_checkpoint": false,
+                    "val_exclude": [
+                        "data/DownSampled/Vijayan2021/val"
+                    ],
+                    "val_path": [
+                        "data/DownSampled/Kierzkowski2012/val",
+                        "data/DownSampled/Willis2016/val"
+                    ],
+                    "voxel_size_stacks": 171,
+                    "voxel_size_stacks_missing": 0,
+                    "voxel_size_zyx": [
+                        0.5113061600261264,
+                        0.4677953350613689,
+                        0.46779533401567336
+                    ],
+                    "voxel_size_zyx_max": [
+                        0.6000000238418579,
+                        0.6480000019073486,
+                        0.6480000019073486
+                    ],
+                    "voxel_size_zyx_min": [
+                        0.4180000126361847,
+                        0.43929415941238403,
+                        0.43929415941238403
+                    ]
+                },
+                "checkpoint": "best; 902 completed epochs; SHA-256: a2439bca77d876aa9a71f244246afa7e137749dc49d64972da5bb21c2b8d12d8",
+                "input_normalization": "Per-patch z-score embedded in model: (x - mean(x)) / max(std(x), 0.1). External Standardize: No.",
+                "metadata_version": "2",
+                "provenance_note": "train_date records a resumed run. Training source git commit and model licence are unrecorded. References follow Richard's MultiscaleBoundaries500 metadata for the same named training datasets; individual image-to-publication mapping has not been independently verified.",
+                "software": "mxcnn",
+                "train_cmd": "python train.py --model attention --task boundary --dim 3d --train_path data/DownSampled/Kierzkowski2012/train data/DownSampled/Willis2016/train --val_path data/DownSampled/Kierzkowski2012/val data/DownSampled/Willis2016/val --train_exclude data/DownSampled/Vijayan2021/train --val_exclude data/DownSampled/Vijayan2021/val --feat_channels 16 --patch_size 128 128 128 --cldice_weight 0.3 --boundary_pos_weight 15 --focal_gamma 1.5 --invert_p 0.5 --labeled_threshold 0.15 --patches_per_epoch 400 --batch_size 2 --num_workers 16 --prefetch_factor 2 --pin_memory --precision 32-true --epochs 1000 --resume_checkpoint checkpoint/last.ckpt --output_path checkpoint --log_path tensorboard",
+                "training_data": "Kierzkowski2012, Willis2016, Vijayan2021 (exclusion masks).",
+                "voxel_size_zyx_max": [
+                    0.6000000238418579,
+                    0.6480000019073486,
+                    0.6480000019073486
+                ],
+                "voxel_size_zyx_min": [
+                    0.4180000126361847,
+                    0.43929415941238403,
+                    0.43929415941238403
+                ]
+            }
+        },
+        "maintainers": [
+            {
+                "name": "Nicola Trozzi",
+                "affiliation": "University of Lausanne",
+                "orcid": "0000-0003-3951-6533",
+                "github_user": "nicolatrozzi",
+                "email": "nicola.trozzi@unil.ch"
+            }
+        ],
+        "version": "1.0.0",
+        "uploader": {
+            "name": "Nicola Trozzi",
+            "email": "nicola.trozzi@outlook.com"
+        },
+        "id": "fast-skunk",
+        "id_emoji": "🦨"
+    },
+    "rdf_yaml_sha256": "f646f1a4f34c177836246ce6eaa5668b3ce5a4522f46aae68e00bc296d4f0a6b",
+    "status": "untested"
+}
