@@ -2,7 +2,7 @@
     "count_per_type": {
         "application": 65,
         "dataset": 51,
-        "model": 185,
+        "model": 190,
         "notebook": 4,
         "tracking": 1
     },
@@ -12,7 +12,7 @@
             "type": "model",
             "versions": [
                 {
-                    "comment": "Updated model",
+                    "comment": "Accepted by github|49943582",
                     "created_at": "2025-07-01T22:53:02Z",
                     "sha256": "d918f2015f272d3a146ac7dfc4c25486377f6d6703bc1b3421f531c7b3a2ba15",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/affable-shark/files/rdf.yaml?version=v0",
@@ -103,9 +103,9 @@
             "type": "model",
             "versions": [
                 {
-                    "comment": null,
+                    "comment": "Updated model",
                     "created_at": "2025-07-01T22:52:58Z",
-                    "sha256": "9e8ce9f3ee32305b7f7485ef70a1044de96ab91563bb59e63b48065c64865c31",
+                    "sha256": "4569d0da60b6fd636ce461ccc4829f9a4875cb98d62c9b64288d9b115fbbe3b8",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/kind-seashell/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
@@ -4173,8 +4173,73 @@
                     "version": "v0"
                 }
             ]
+        },
+        {
+            "id": "bioimage-io/fast-skunk",
+            "type": "model",
+            "versions": [
+                {
+                    "comment": "Published by thefynnbe@gmail.com",
+                    "created_at": "2026-12-16T13:11:26Z",
+                    "sha256": "f646f1a4f34c177836246ce6eaa5668b3ce5a4522f46aae68e00bc296d4f0a6b",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fast-skunk/files/bioimageio.yaml?version=v0",
+                    "version": "v0"
+                }
+            ]
+        },
+        {
+            "id": "bioimage-io/cheerful-elephant",
+            "type": "model",
+            "versions": [
+                {
+                    "comment": "Published by thefynnbe@gmail.com",
+                    "created_at": "2026-12-16T13:14:26Z",
+                    "sha256": "3dd1f921261f069e095dfce639d7460b599ca6e26e35ea353e37417d52a1eca6",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/cheerful-elephant/files/bioimageio.yaml?version=v0",
+                    "version": "v0"
+                }
+            ]
+        },
+        {
+            "id": "bioimage-io/gorgeous-monkey",
+            "type": "model",
+            "versions": [
+                {
+                    "comment": "Accepted by google-oauth2|109398169297807010606",
+                    "created_at": "2026-12-16T09:06:35Z",
+                    "sha256": "ab1faca90c8f587b2ca241cd55054b05a84a8a8bcb1e5d0cd6cc27b32fef2f67",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/gorgeous-monkey/files/bioimageio.yaml?version=v0",
+                    "version": "v0"
+                }
+            ]
+        },
+        {
+            "id": "bioimage-io/passionate-peacock",
+            "type": "model",
+            "versions": [
+                {
+                    "comment": "Published by thefynnbe@gmail.com",
+                    "created_at": "2026-12-16T20:44:57Z",
+                    "sha256": "be61c62535dec0b19aa1e807684dfa29a45bf5678b8ece36044d2468868dde6a",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/bioimageio.yaml?version=v0",
+                    "version": "v0"
+                }
+            ]
+        },
+        {
+            "id": "bioimage-io/stupendous-trex",
+            "type": "model",
+            "versions": [
+                {
+                    "comment": "Published by thefynnbe@gmail.com",
+                    "created_at": "2026-12-16T20:49:16Z",
+                    "sha256": "920ab988add80453b1c172b8526df808d1fb05e21a34a844632cc8acc790b3e4",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-trex/files/bioimageio.yaml?version=v0",
+                    "version": "v0"
+                }
+            ]
         }
     ],
-    "timestamp": "2026-12-16T05:54:16.480156",
-    "total": 306
+    "timestamp": "2026-12-17T05:10:47.664038",
+    "total": 311
 }
