@@ -1,0 +1,338 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "bioimageio.yaml",
+                    "known_files": {
+                        "Boundaries.onnx": "b2916afc686fdbb2e2613659a5f962227bf48fb604a8cf394ebe4b5fbf9a4951",
+                        "Boundaries.pt": "fe2af99771c70d2fd21d7b9a5450ae439fc141ebb0fd7aa18465c291c9c5103b",
+                        "README.md": "72a70d42f78e259b7ff6417cc124ac07f1a7caad0cb87133f090977e33afeead",
+                        "cover.png": "cc78c31f698f906e973c03fee38c84dfec637f4dc160860821739731a28c1cd8",
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/Boundaries.onnx?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/Boundaries.pt?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/README.md?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/cover.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/sample_input.tif?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/sample_output.tif?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/test_input.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/test_output.npy?version=v0": null,
+                        "sample_input.tif": "161b55f54aed9d319dddcbba3194f52bb40e73bc1228273092bc71d8059c3741",
+                        "sample_output.tif": "168d60691ed02853649c6a9cd1aae76f87a0c02c924bf2770901aad120e84b94",
+                        "test_input.npy": "3cc941662ae1846703adb46f0bd35dfd924046cb503778f356d71a5cf906a603",
+                        "test_output.npy": "370326dd8f3175191e8d2dae1bf18af4b3fd75ac9881013f94b068359e9365f6"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files?version=v0",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.17",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Using existing conda environment '4d82a6bc4511b4ad0459f190edebc373e2ca235c8452606867e45b1507100a34'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Reproduce test outputs from test inputs (onnx)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "onnxruntime",
+                        "pip"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "onnx"
+                        ],
+                        "msg": "Output `probability`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Reproduce test outputs from test inputs blockwise (onnx)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "onnxruntime",
+                        "pip"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "onnx"
+                        ],
+                        "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "onnx"
+                        ],
+                        "msg": "Output `probability`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Run onnx inference for inputs with batch_size: 1 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Run onnx inference for inputs with batch_size: 1 and size parameter n: 1",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "onnx"
+                ],
+                "name": "Run onnx inference for inputs with batch_size: 1 and size parameter n: 2",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Using existing conda environment 'ff4004797ffe47c6e2ace6924fee04f2fdfc1c9d72074f13429dc2b67b6ab9c4'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Reproduce test outputs from test inputs (torchscript)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.6.0",
+                        "torchvision==0.21.0"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "torchscript"
+                        ],
+                        "msg": "Output `probability`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Reproduce test outputs from test inputs blockwise (torchscript)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "pip",
+                        "pytorch==2.6.0",
+                        "torchvision==0.21.0"
+                    ],
+                    "name": null
+                },
+                "saved_conda_compare": "\nEnvironmentSpecPluginNotDetected: Unable to detect the environment format for the provided file.\nPlease add to your prior command: --env-spec <format>\n\nAvailable formats:\n    - cep-24: CEP-24 compliant YAML environment specification\n    - conda-lock-v1: Multi-platform lockfile format with exact package versions\n    - environment.yml: Standard YAML environment specification with dependencies\n    - explicit: Explicit package URLs for fully reproducible environments\n    - rattler-lock-v6: Rattler-based lockfile format from pixi\n    - requirements.txt: Simple text file with package specifications\n\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "torchscript"
+                        ],
+                        "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "torchscript"
+                        ],
+                        "msg": "Output `probability`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Run torchscript inference for inputs with batch_size: 1 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Run torchscript inference for inputs with batch_size: 1 and size parameter n: 1",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "torchscript"
+                ],
+                "name": "Run torchscript inference for inputs with batch_size: 1 and size parameter n: 2",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.17.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.5.17",
+        "id": "passionate-peacock",
+        "metadata_completeness": 0.609271523178808,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-peacock/files/bioimageio.yaml?version=v0",
+        "status": "passed",
+        "traceback": null,
+        "type": "model",
+        "version": "1.0.0",
+        "warnings": null
+    },
+    "error": null,
+    "links": [
+        "bioimageio/bioimageio.core"
+    ],
+    "score": 1.0,
+    "status": "passed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.12.1"
+}
