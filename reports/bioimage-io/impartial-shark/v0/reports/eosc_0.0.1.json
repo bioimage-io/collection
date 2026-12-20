@@ -1,6 +1,6 @@
 {
     "badge": null,
-    "details": "Filtered out/failed in stage: filter\nLast checked on 2026-12-15\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
+    "details": "Filtered out/failed in stage: filter\nLast checked on 2026-12-20\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
     "error": "TensorFlow model whose BioImage.IO inference check is 'failed' (see https://hypha.aicell.io/bioimage-io/artifacts/test-report-impartial-shark/files/published/test_report.json)",
     "links": [],
     "score": 0.0,
