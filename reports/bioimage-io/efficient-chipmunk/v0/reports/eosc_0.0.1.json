@@ -1,6 +1,6 @@
 {
     "badge": null,
-    "details": "Filtered out/failed in stage: prediction test\nLast checked on 2026-12-15\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
+    "details": "Filtered out/failed in stage: prediction test\nLast checked on 2026-12-20\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
     "error": "ModuleNotFoundError(\"No module named 'plantseg'\") [single exception in ExceptionGroup]",
     "links": [],
     "score": 0.0,
