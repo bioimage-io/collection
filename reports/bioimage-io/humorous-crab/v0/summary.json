@@ -923,6 +923,7 @@
             "biapy_3.7.1": 0.0,
             "biapy_3.7.2": 0.0,
             "biapy_3.7.3": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.10.0": 1.0,
             "bioimageio.core_0.10.2": 1.0,
             "bioimageio.core_0.10.3": 0.5,
@@ -1037,6 +1038,16 @@
                 "status": "failed"
             },
             "3.7.3": {
+                "badge": null,
+                "details": "[all] Model needs to have a single input.\n",
+                "error": "[all] Model needs to have a single input.\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "[all] Model needs to have a single input.\n",
                 "error": "[all] Model needs to have a single input.\n",
