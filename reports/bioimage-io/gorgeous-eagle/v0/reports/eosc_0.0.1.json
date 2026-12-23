@@ -1,0 +1,10 @@
+{
+    "badge": null,
+    "details": "Filtered out/failed in stage: prediction test\nLast checked on 2026-12-20\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
+    "error": "timed out after 20 min",
+    "links": [],
+    "score": 0.0,
+    "status": "failed",
+    "tool": "eosc",
+    "tool_version": "0.0.1"
+}
