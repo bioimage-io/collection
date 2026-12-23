@@ -143,10 +143,10 @@
         "core_compatibility": 1.0,
         "metadata_completeness": 0.6621621621621622,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.8322072072072072,
-        "overall_partner_tool_compatibility": 0.6666666666666666,
+        "overall_compatibility": 0.9155405405405406,
+        "overall_partner_tool_compatibility": 1.0,
         "tool_compatibility": {
-            "biapy": 0.0,
+            "biapy": 1.0,
             "bioimageio.core": 1.0,
             "careamics": 0.0,
             "deepimagej": 0.0,
@@ -155,6 +155,7 @@
         },
         "tool_compatibility_version_specific": {
             "biapy_3.6.5": 0.0,
+            "biapy_3.7.4": 1.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 1.0,
             "bioimageio.core_0.12.1": 1.0,
@@ -203,6 +204,16 @@
                 ],
                 "score": 0.0,
                 "status": "failed"
+            },
+            "3.7.4": {
+                "badge": null,
+                "details": "",
+                "error": "",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 1.0,
+                "status": "passed"
             }
         },
         "bioimageio.core": {

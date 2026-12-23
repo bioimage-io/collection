@@ -1,0 +1,237 @@
+{
+    "rdf_content": {
+        "name": "Cellpose-SAM student (DINOv2 ViT-S) grayscale",
+        "description": "Student of Cellpose-SAM (cpsam_v2) obtained by knowledge distillation: DINOv2 ViT-S/14 with registers as backbone (22.7M parameters in total, against 304.6M) with the readout and heads of cpsam_v2, trained on the Cellpose cyto/cyto2 dataset. Input: 1 channel (grayscale); same weights as the 3-channel student, the network fills the other two channels with zeros. It returns instance labels (0 = background): the network outputs Cellpose's raw maps, named with BiaPy's channel codes, 'Gv' and 'Gh' (vertical and horizontal flows, x5) and 'F' (cell probability, after a sigmoid), and Cellpose's flow-following post-processing ('cellpose_flow_dynamics') turns them into instances. BiaPy consumes the raw maps and creates the instances itself. Runs in fp32; the 'precision' kwarg can pick bf16 or dynamic int8 instead, faster but without reproducing the test tensors exactly.\n\nrepresentation: Gv+Gh+F",
+        "covers": [
+            {
+                "source": "cover.png",
+                "sha256": "0e7f901412430d0be5b374a417e1e82ee5e2a48a86f070fab742d9e94de5a32a"
+            }
+        ],
+        "documentation": {
+            "source": "documentation.md",
+            "sha256": "00d611209ecf295048d1a615836d34a26795564a425f5c88cf09df36ebc2fd0a"
+        },
+        "authors": [
+            {
+                "name": "Francisco Manuel Castro Payan",
+                "github_user": "fmcp"
+            },
+            {
+                "name": "Daniel Franco-Barranco",
+                "github_user": "danifranco"
+            }
+        ],
+        "cite": [
+            {
+                "text": "Pachitariu, Rariden and Stringer. Cellpose-SAM: superhuman generalization for cellular segmentation. bioRxiv (2025)",
+                "doi": "10.1101/2025.04.28.651001"
+            },
+            {
+                "text": "Stringer, Wang, Michaelos and Pachitariu. Cellpose: a generalist algorithm for cellular segmentation. Nature Methods (2021)",
+                "doi": "10.1038/s41592-020-01018-x"
+            },
+            {
+                "text": "BiaPy: accessible deep learning on bioimages",
+                "doi": "10.1038/s41592-025-02699-y"
+            },
+            {
+                "text": "Oquab et al. DINOv2: Learning Robust Visual Features without Supervision. TMLR (2024)",
+                "doi": "10.48550/arXiv.2304.07193"
+            },
+            {
+                "text": "Darcet et al. Vision Transformers Need Registers. ICLR (2024)",
+                "doi": "10.48550/arXiv.2309.16588"
+            }
+        ],
+        "license": "BSD-3-Clause",
+        "git_repo": "https://github.com/PaulaRuizB/DINO_UMA_UPV",
+        "maintainers": [
+            {
+                "name": "Daniel Franco-Barranco",
+                "github_user": "danifranco"
+            }
+        ],
+        "tags": [
+            "cellpose",
+            "cells",
+            "nuclei",
+            "fluorescence-light-microscopy",
+            "brightfield",
+            "2d",
+            "cellpose-sam",
+            "pytorch",
+            "biapy",
+            "instance-segmentation",
+            "dinov2",
+            "knowledge-distillation"
+        ],
+        "version": "0.1.0",
+        "format_version": "0.5.12",
+        "type": "model",
+        "inputs": [
+            {
+                "id": "input0",
+                "axes": [
+                    {
+                        "type": "batch",
+                        "size": 1
+                    },
+                    {
+                        "type": "channel",
+                        "channel_names": [
+                            "channel0"
+                        ]
+                    },
+                    {
+                        "size": 256,
+                        "id": "y",
+                        "type": "space"
+                    },
+                    {
+                        "size": 256,
+                        "id": "x",
+                        "type": "space"
+                    }
+                ],
+                "test_tensor": {
+                    "source": "test-input.npy",
+                    "sha256": "03f62935dba05a0e5efcca1c772e89cb32e0962889bea3992b2e60ed99767c6b"
+                },
+                "data": {
+                    "type": "float32"
+                },
+                "preprocessing": [
+                    {
+                        "id": "ensure_dtype",
+                        "kwargs": {
+                            "dtype": "float32"
+                        }
+                    },
+                    {
+                        "id": "scale_range",
+                        "kwargs": {
+                            "axes": [
+                                "y",
+                                "x"
+                            ],
+                            "min_percentile": 1,
+                            "max_percentile": 99
+                        }
+                    },
+                    {
+                        "id": "ensure_dtype",
+                        "kwargs": {
+                            "dtype": "float32"
+                        }
+                    }
+                ]
+            }
+        ],
+        "outputs": [
+            {
+                "id": "output0",
+                "axes": [
+                    {
+                        "type": "batch",
+                        "size": 1
+                    },
+                    {
+                        "description": "Instance labels, 0 = background",
+                        "type": "channel",
+                        "channel_names": [
+                            "labels"
+                        ]
+                    },
+                    {
+                        "halo": 32,
+                        "size": {
+                            "tensor_id": "input0",
+                            "axis_id": "y",
+                            "offset": 0
+                        },
+                        "id": "y",
+                        "type": "space",
+                        "scale": 1
+                    },
+                    {
+                        "halo": 32,
+                        "size": {
+                            "tensor_id": "input0",
+                            "axis_id": "x",
+                            "offset": 0
+                        },
+                        "id": "x",
+                        "type": "space",
+                        "scale": 1
+                    }
+                ],
+                "test_tensor": {
+                    "source": "test-output.npy",
+                    "sha256": "810cd194a4eb6fd31f2d71cc16a299a253f1b362ffd083ee1bbd17ffc96d4f94"
+                },
+                "data": {
+                    "type": "float32"
+                },
+                "postprocessing": [
+                    {
+                        "id": "cellpose_flow_dynamics",
+                        "kwargs": {
+                            "cellprob_threshold": 0.5,
+                            "flow_threshold": 0.4,
+                            "do_3D": false,
+                            "min_size": 15,
+                            "output_dtype": "uint32"
+                        }
+                    },
+                    {
+                        "id": "ensure_dtype",
+                        "kwargs": {
+                            "dtype": "float32"
+                        }
+                    }
+                ]
+            }
+        ],
+        "training_data": null,
+        "weights": {
+            "pytorch_state_dict": {
+                "source": "weights.pt",
+                "sha256": "74ed162717578e73399a8ed63a16c6b963c7abf5859060f9760e871e4e099020",
+                "architecture": {
+                    "source": "model.py",
+                    "sha256": "367b77edccdc7e7fee589e2cbae4db3885e8acf8a4e22da792e2159ce4f2d7f6",
+                    "callable": "CellposeStudent",
+                    "kwargs": {
+                        "embed_dim": 384,
+                        "depth": 12,
+                        "num_heads": 6,
+                        "num_registers": 4,
+                        "patch_size": 14,
+                        "grid": 32,
+                        "neck_channels": 256,
+                        "readout_features": 3,
+                        "token_stride": 8,
+                        "output_channels": [
+                            3
+                        ],
+                        "explicit_activations": true,
+                        "precision": "fp32"
+                    }
+                },
+                "pytorch_version": "2.12.1",
+                "dependencies": {
+                    "source": "environment.yaml",
+                    "sha256": "94ed2a1b95db022d61fe1fb26a6990ea92b924d637048f8944bc9d81cf9bc704"
+                }
+            }
+        },
+        "uploader": {
+            "email": "danialtza@gmail.com"
+        },
+        "id": "romantic-sheep",
+        "id_emoji": "🐑"
+    },
+    "rdf_yaml_sha256": "7f2261764844b25adc437547c83ffbc768fd953030a9bb9a32235b5adfe33fbb",
+    "status": "untested"
+}

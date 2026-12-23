@@ -155,6 +155,7 @@
         },
         "tool_compatibility_version_specific": {
             "biapy_3.6.5": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 0.5,
             "bioimageio.core_0.12.1": 0.5,
@@ -198,6 +199,16 @@
                 "badge": null,
                 "details": "[all] pytorch_state_dict not found in model RDF or inputs != 1\n",
                 "error": "[all] pytorch_state_dict not found in model RDF or inputs != 1\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
+                "badge": null,
+                "details": "[all] Model has incompatible dependencies: plantseg\n",
+                "error": "[all] Model has incompatible dependencies: plantseg\n",
                 "links": [
                     "biapy/biapy"
                 ],
