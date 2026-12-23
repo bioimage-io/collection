@@ -277,14 +277,17 @@
             "biapy": 0.0,
             "bioimageio.core": 1.0,
             "careamics": 0.0,
+            "eosc": 0.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
             "biapy_3.7.3": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 1.0,
             "bioimageio.core_0.12.1": 1.0,
             "careamics_0.3.5": 0.0,
+            "eosc_0.0.1": 0.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0b1": 0.0,
@@ -295,6 +298,16 @@
     "tests": {
         "biapy": {
             "3.7.3": {
+                "badge": null,
+                "details": "[all] Model needs to have a single input.\n",
+                "error": "[all] Model needs to have a single input.\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "[all] Model needs to have a single input.\n",
                 "error": "[all] Model needs to have a single input.\n",
@@ -1393,6 +1406,16 @@
                 "links": [],
                 "score": 0.0,
                 "status": "not-applicable"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Filtered out/failed in stage: prediction test\nLast checked on 2026-12-20\nsee https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/failed_models.json",
+                "error": "timed out after 20 min",
+                "links": [],
+                "score": 0.0,
+                "status": "failed"
             }
         },
         "ilastik": {

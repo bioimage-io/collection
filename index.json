@@ -1,9 +1,8 @@
 {
     "count_per_type": {
-        "application": 65,
-        "dataset": 51,
-        "model": 190,
-        "notebook": 4,
+        "application": 32,
+        "dataset": 19,
+        "model": 69,
         "tracking": 1
     },
     "items": [
@@ -255,208 +254,6 @@
             ]
         },
         {
-            "id": "bioimage-io/loyal-squid",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:47Z",
-                    "sha256": "05ced0c01083af088ec03ee9038538d11136c20b46c6d686c9d09ce002ef419f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/loyal-squid/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/wild-whale",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:46Z",
-                    "sha256": "73bf9772ce1882b7406a6f40d55a42cf6e6bc44137e9a25db57c60d8b7e16dd7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/wild-whale/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/pioneering-rhino",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:46Z",
-                    "sha256": "6bddc6e1c6f8687ec305bc4418c650dc8e476f51b011fef4efbb6b713e213ab8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/pioneering-rhino/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/straightforward-crocodile",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:46Z",
-                    "sha256": "616e9e91e645c5c0b137cc011c17b2170420f28a9be0f170291a8cd84bd70fce",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/straightforward-crocodile/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/thoughtful-turtle",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:46Z",
-                    "sha256": "b2ff75cc8d7926b5dfb4781411ed97d585f08f974c38151e53795f04c2fba665",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/thoughtful-turtle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/laid-back-lobster",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:44Z",
-                    "sha256": "58107098a5d44c20854fe036cf7131116c2017fbf9968f1bfb7afab72a375940",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/laid-back-lobster/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/passionate-t-rex",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:43Z",
-                    "sha256": "e8a5976a6dda10f860aeda169617d685d1a994623861d755c27be2cd904dcac1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-t-rex/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/independent-shrimp",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:42Z",
-                    "sha256": "8253b9f4dd66c828eebe5691792dea303db8ef313fcc9ae11b3003c2d6596c1b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/independent-shrimp/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/naked-microbe",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:42Z",
-                    "sha256": "accc1313e098694296ab786b3a2af25af1fde6d1cdeabd77bd97e3ad2ca14370",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/naked-microbe/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/polite-pig",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:52:42Z",
-                    "sha256": "60b5d4b4eb373b58fdd26da737f66027414bea23f6180f7e23ae11afb749a8d6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/polite-pig/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/impartial-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:40Z",
-                    "sha256": "d2cd5c9e1081ca4e99f160256ea7970c064bcec923171c59756127b4e78470d8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/impartial-shark/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/joyful-deer",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2025-07-01T22:52:38Z",
-                    "sha256": "430d713665b695222b6ad77381f6fd1759da206c0769ff69d0f39dccaa16000c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/joyful-deer/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-08-20T13:18:07Z",
-                    "sha256": "2aa379dca3a6f7f4a70265af927616d099a783e25bf85ebcb151e66c10835897",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/joyful-deer/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/determined-chipmunk",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:52:38Z",
-                    "sha256": "f91fe58506ae8645632252980fe920a89ade1c265fc44cb7e92808289bc70397",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/determined-chipmunk/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/easy-going-sauropod",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:38Z",
-                    "sha256": "b407dbe11a8caa0cbaa446cdbcbfc7039d9a0a94c93c604e552d2016c4ad71c7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/easy-going-sauropod/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/nice-peacock",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:37Z",
-                    "sha256": "f8da317dc58c5f4db97518debbf99dc1c1dd80c9fc718a2e0007573c1a0b9d00",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/nice-peacock/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/noisy-fish",
             "type": "model",
             "versions": [
@@ -548,71 +345,6 @@
             ]
         },
         {
-            "id": "bioimage-io/assertive-hiking-boot",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:31Z",
-                    "sha256": "97fd73083875daa6b3218aa4fe24557702c5bc5584c0b1da7f4efc5926e8d5ae",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/assertive-hiking-boot/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/amiable-crocodile",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:30Z",
-                    "sha256": "057619d45e82d117311cf0f2ead8b9ecba1fe4ce51412cced3f3b7e68ef06cc2",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/amiable-crocodile/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/zingy-mango",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:30Z",
-                    "sha256": "ce2f1f85e2a1e9ae8f029b69b0d7b809f046387ad1996da862f3019398d76496",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/zingy-mango/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/whimsical-helmet",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:29Z",
-                    "sha256": "ce83de059cd87a078313117fdf1ccaeb294c03beda85fa563bb6f8576695b40d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/whimsical-helmet/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/vibrant-scarf",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:27Z",
-                    "sha256": "6fe61a7a206262488844a0107917c44135096acf81aa5f214a1df12253758333",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/vibrant-scarf/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/uplifting-backpack",
             "type": "application",
             "versions": [
@@ -660,123 +392,6 @@
                     "created_at": "2025-07-01T22:52:25Z",
                     "sha256": "d5dc820347276a7464d095576a01e915f911a9e549e5100ece800228fe9bbb81",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/timeless-running-shirt/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/tangible-pepper",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:24Z",
-                    "sha256": "0bb183d4b2914c60a70ed6532542f247bb4d585db428e19674df39cc00ddbe0c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/tangible-pepper/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sweet-swimsuit",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:24Z",
-                    "sha256": "f241b1bee25a7175e7f97babc93e91e5f2537a75ce40e064e2a26bef09f16f94",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sweet-swimsuit/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sweet-doughnut",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:22Z",
-                    "sha256": "a7bc6fab08397ae65fcc804f4f12615cdce2f21c836c1fc947381f48ff2c0206",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sweet-doughnut/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sweet-pineapple",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:22Z",
-                    "sha256": "76dbacf6d71202ce86973fc819936562af5c6dd2c262407a05b7664d1c2b49a8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sweet-pineapple/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/supple-safety-vest",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:22Z",
-                    "sha256": "731fe19ad1f3cb685cfb42437b9dc6d16d4c3cc3ab0bca6cd2f6ee707deb512f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/supple-safety-vest/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/striking-necktie",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:21Z",
-                    "sha256": "03d33e4c05bad206cd332624cf814ba92b0e5eb6a6c9e6939568baba836935fb",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/striking-necktie/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/splendid-pie",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:21Z",
-                    "sha256": "9e973d646de6f55f07e8caf91cd9c97553d4173de98f5817cef306295c078c88",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/splendid-pie/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/spicy-cucumber",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:18Z",
-                    "sha256": "e700080b0bf2d31a9295da4593e6aec93000da3dddeee9bd48f255d7bc1bcce7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/spicy-cucumber/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sparkling-sari",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:18Z",
-                    "sha256": "649c9330ef5fa93a435d8c71268d2a8a43a51fad70b3b0b7964645369359f1f8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sparkling-sari/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -860,19 +475,6 @@
             ]
         },
         {
-            "id": "bioimage-io/silken-briefs",
-            "type": "notebook",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:12Z",
-                    "sha256": "63e0744a8141407a47b6799060bff97f367c94d64eb397a574ee2f87d57fcc3b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/silken-briefs/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/sharp-running-shirt",
             "type": "application",
             "versions": [
@@ -881,19 +483,6 @@
                     "created_at": "2025-07-01T22:52:12Z",
                     "sha256": "8f0be892f17686378e6efe3a9b07af03299ec2e13f6b49d2696769f9466d5798",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/sharp-running-shirt/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/seamless-blouse",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:11Z",
-                    "sha256": "a7635af535455e59fd8853d649fffeed0f8a4a418d8a5ac604ab49d021b18f98",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/seamless-blouse/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -912,84 +501,6 @@
             ]
         },
         {
-            "id": "bioimage-io/rich-cheese",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:10Z",
-                    "sha256": "5d50a3b665fef3fb0afdf9887f9dd95c3b6ed8a1033326aae028ec5c68da9ff6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/rich-cheese/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/savory-cheese",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:08Z",
-                    "sha256": "5d9ac630ed735030a88370373f5d03a0cc34575b817f5396e39765528261bf6d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/savory-cheese/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/resplendent-ribbon",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:09Z",
-                    "sha256": "0f6b72918b3a696e304f8cc490d666f8ddf14826d0d59080f228af907dec8ca5",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/resplendent-ribbon/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/resourceful-potato",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:07Z",
-                    "sha256": "8ebd671d87d36cd921e25e93a80ab6356209d724b670f86fe2137afda1f1b38b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-potato/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/regal-ribbon",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:06Z",
-                    "sha256": "f783d9fa45ccb58705cec90b6462070cc90e616befde4b35666eacd60793608c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/regal-ribbon/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/rare-t-shirt",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:06Z",
-                    "sha256": "51d28900e001e571de04ee052e694bb559984882fcf8f919c41212d166a6367f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/rare-t-shirt/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/powerful-sandal",
             "type": "application",
             "versions": [
@@ -998,32 +509,6 @@
                     "created_at": "2025-07-01T22:52:04Z",
                     "sha256": "40f7767ffdf1e1476b21471e202e9b7bb7877e1910680977a1d6668c0d93269f",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/powerful-sandal/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/polished-t-shirt",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:04Z",
-                    "sha256": "4029f3ae6404cac3fccc707f0a3a6e1158689943763dddeacbdeb90bd5bb1f76",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/polished-t-shirt/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/piquant-burger",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:04Z",
-                    "sha256": "a681a485ff3fd302207ec1f2ae4de7af83e7710dde33bb0f5510da07e20c46c2",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/piquant-burger/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1055,58 +540,6 @@
             ]
         },
         {
-            "id": "bioimage-io/nutty-burrito",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:01Z",
-                    "sha256": "17416eee1e7c6fd270e47bd4ff6127869592afc3e5d9b6077660ffb675ae68b6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/nutty-burrito/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/opalescent-ribbon",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:01Z",
-                    "sha256": "b224a57fa20d31fb8ea6de7a14f0ad42854ef1d48c78c468607a001c152d0673",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/opalescent-ribbon/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/nourishing-baguette",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:52:00Z",
-                    "sha256": "d159f44db82a8c64421a42371020ac669c7eae79b3405da2667598952e4bd122",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/nourishing-baguette/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/mesmerizing-shoe",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:59Z",
-                    "sha256": "09e7a2822e9a82c76fe12b1b4d916c8d025f1a21246bd960bc78b996ae5086e0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/mesmerizing-shoe/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/mellow-takeout",
             "type": "dataset",
             "versions": [
@@ -1128,19 +561,6 @@
                     "created_at": "2025-07-01T22:51:58Z",
                     "sha256": "581d0a2c49959b162e2613523e3a5dc73fc559253092f80649836f864ed849bb",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/luxurious-blouse/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/mellow-broccoli",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:57Z",
-                    "sha256": "8eeb0d679044f68479cafd352c85eaeab4d487c5f445b60edf1940b092170a95",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/mellow-broccoli/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1211,19 +631,6 @@
             ]
         },
         {
-            "id": "bioimage-io/light-swimsuit",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:51Z",
-                    "sha256": "0fdd737cc7bab60fa25e62a9564be5b41291b658c5401892d1685b17f38c597e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/light-swimsuit/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/juicy-peanut",
             "type": "dataset",
             "versions": [
@@ -1276,84 +683,6 @@
             ]
         },
         {
-            "id": "bioimage-io/inspiring-sandal",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:46Z",
-                    "sha256": "f2ef078ffa19e754410a31447115feb616bdc3ccacd9d6bd21aea17484565232",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/inspiring-sandal/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/gourmet-bacon",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:47Z",
-                    "sha256": "ba2d3c5333edf5615b05fd01ff7fa288c54f8e68f8877b7c15bf71e21cd7ac6e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/gourmet-bacon/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/glorious-graduation-hat",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:45Z",
-                    "sha256": "d7343a89d239ce808dbf0057a89102e0e0614a2fb6fed1e882ee1eee8a9b11c6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/glorious-graduation-hat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fun-high-heels",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:45Z",
-                    "sha256": "7c8f8b804e37ae45ca54a1b1560dab2922031f93fe30d5228c4854e07cdf87c7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fun-high-heels/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fruity-sushi",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:44Z",
-                    "sha256": "e127dd3f29cb82d7e533399da21f086e21a381d1125705bbcf9e90c26d55bf77",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fruity-sushi/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fragrant-baguette",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:42Z",
-                    "sha256": "d54a24f918f2be752a86cec9d969245cd41ae74559e66a216d19719d8d111bb1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fragrant-baguette/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/fluid-glasses",
             "type": "application",
             "versions": [
@@ -1362,97 +691,6 @@
                     "created_at": "2025-07-01T22:51:42Z",
                     "sha256": "db14a55fe4232c14eab493969891df88910caa0602edee5a9e5326d2dadf18b2",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/fluid-glasses/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fluffy-popcorn",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:42Z",
-                    "sha256": "de68d06d177068e2021cbd4857fbaba9947d0181c13d53964158a230fece4079",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fluffy-popcorn/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/flexible-sandal",
-            "type": "notebook",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:42Z",
-                    "sha256": "85e986c050bb7fbe7f7e4cfb537e41033c71523013d9e5a0fdb395e03869c09a",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/flexible-sandal/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/flexible-helmet",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:40Z",
-                    "sha256": "27adffcb77bd7f62d87839871c0621656bf11a3ba43f63f3042409a02f9fe0ce",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/flexible-helmet/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/exquisite-curry",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:39Z",
-                    "sha256": "a8cda402d3c3c4914ae0e992e9a54baf48337c14bf280f1683a1543f50aec6f9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/exquisite-curry/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/flattering-bikini",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:38Z",
-                    "sha256": "fb0f03d4f841b1d120b49e60d3f67b6dc6efbdf82691ca8cfc78cdf8a105e861",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/flattering-bikini/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/dramatic-dress",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:38Z",
-                    "sha256": "5a61006087f023cd3e72a333a7de9c2936ec0d60d896d5124622e4c5b705435b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dramatic-dress/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/exciting-backpack",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:38Z",
-                    "sha256": "1e25ce3e9389773df3b9d23b8bd133cf8b1482160eec2d8e8888f6aa6f3e681f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/exciting-backpack/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1549,19 +787,6 @@
             ]
         },
         {
-            "id": "bioimage-io/classy-googles",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:31Z",
-                    "sha256": "de633adc59e6631e18fe0b9475a972dec5ea4238ea7303d1caa87b6200d7e2e7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/classy-googles/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/comfortable-hiking-boot",
             "type": "application",
             "versions": [
@@ -1575,19 +800,6 @@
             ]
         },
         {
-            "id": "bioimage-io/chewy-garlic",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:30Z",
-                    "sha256": "821f035436ef78068e1db33c96e80dd81971c411308cd3566e0e66ba3b22e28e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/chewy-garlic/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/cheerful-cap",
             "type": "application",
             "versions": [
@@ -1596,58 +808,6 @@
                     "created_at": "2025-07-01T22:51:29Z",
                     "sha256": "a509512c5ba1f337cf7fd563cf541810d0404bda7888a22c7c6ae085ceef5fa6",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/cheerful-cap/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/buttery-sandwich",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:27Z",
-                    "sha256": "51e01c89fce4d927bbcc3f85428a104bd7e3623510d0e2b978d79b9da16b9d68",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/buttery-sandwich/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/buttery-apple",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:27Z",
-                    "sha256": "84ff59d5f8d782794f5a54b6f5ee52db993d6df792b395889638321bfedc5e19",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/buttery-apple/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/brilliant-gloves",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:27Z",
-                    "sha256": "6483d604cce46e3d57ec774f330162533688ef358d9826e68bc01c925051f798",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/brilliant-gloves/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/bountiful-moon-cake",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:26Z",
-                    "sha256": "fd85ae4a376b776892b49cb1852ae2a2e990e87f9cfa2887e5c89c8b53578426",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/bountiful-moon-cake/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1718,45 +878,6 @@
             ]
         },
         {
-            "id": "bioimage-io/appetizing-peach",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:22Z",
-                    "sha256": "43f5567a638d579a9e59d77dcb983a250f527bad794ff2d2c9fdf3e4ba978853",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/appetizing-peach/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/appealing-popcorn",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:20Z",
-                    "sha256": "74a3c6584bf6a5117fc4addc925bbb00883e5fcce4b236e9541552f6ac131822",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/appealing-popcorn/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/adorable-blouse",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:19Z",
-                    "sha256": "8930078ca776cc6525cf16f16471d9ef61d137d3803e8c3848208c9beb8b8fcd",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/adorable-blouse/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/emotional-cricket",
             "type": "model",
             "versions": [
@@ -1765,19 +886,6 @@
                     "created_at": "2025-07-01T22:51:19Z",
                     "sha256": "33865487253126a081074603648a693ab2d8a406080b77936876e4a242389d6c",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/emotional-cricket/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/ambitious-sloth",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated README.md",
-                    "created_at": "2025-07-01T22:51:19Z",
-                    "sha256": "caf162e847a0812fb7704e7848b1ee68f46383278d8b74493553fe96750d1e39",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/ambitious-sloth/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1792,46 +900,6 @@
                     "sha256": "3e9e6070be8e6791b3508ab1964cc2a19836085b42e0ed36b91c83c5ba91bd43",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/charismatic-whale/files/rdf.yaml?version=v0",
                     "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/wild-rhino",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:51:16Z",
-                    "sha256": "be43087d3acd6c41a78766155217ad33b58736e06df2a5e4fa50aef801072320",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/wild-rhino/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-08-06T10:02:07Z",
-                    "sha256": "f7ce031edffe62bed77d44618b3008e0d751add3a2a6fd911b4ad100aa7955f8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/wild-rhino/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/dazzling-spider",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added environment.yml",
-                    "created_at": "2025-07-01T22:51:13Z",
-                    "sha256": "6934b952faa275c369a009c72b4d369edc5e8ec9710f300f2021cd33ff3a7a59",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dazzling-spider/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-08-06T10:33:59Z",
-                    "sha256": "8576ff40a72cee09eec2aa190af5a900c5595ad389eb79184782471d483fba75",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dazzling-spider/files/rdf.yaml?version=v1",
-                    "version": "v1"
                 }
             ]
         },
@@ -1864,58 +932,6 @@
                     "created_at": "2025-07-01T22:51:13Z",
                     "sha256": "68de87babbafd64ed90115e139d92a59c36123f2d7f9b659f996d53b4bf3b854",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/dynamic-t-rex/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/famous-fish",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:51:13Z",
-                    "sha256": "8ff5c1f650ac23951632ef5ada0b77c8ea8bcc89dcc3d6f99d92efe4386b3ffb",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/famous-fish/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/happy-elephant",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:51:14Z",
-                    "sha256": "94fd5c580305972ba915aa0fd13180342d471759d31b75caa46210f1bd09099b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/happy-elephant/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/resourceful-lizard",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by github|15139589",
-                    "created_at": "2025-07-16T09:13:40Z",
-                    "sha256": "1113cc7c69a1a7bd47c955e70c3a042ae4ed30d1d1c0345ec9e547987656f291",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-lizard/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/affectionate-cow",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2025-07-15T13:39:04Z",
-                    "sha256": "83390cbabe210cbe6fb8fd6762d18cb443278b5108631bc9ebb1d489bffa6df1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/affectionate-cow/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -1960,142 +976,6 @@
             ]
         },
         {
-            "id": "bioimage-io/idealistic-rat",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:16Z",
-                    "sha256": "8991e2848fb216fe239ea85c70ef57f077414f532eb40f2fb67d53acba79a38d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-10-05T15:53:32Z",
-                    "sha256": "82736da472e26a146fa7a6573489d2a29f19604b7586ad41c4c11d72890b5703",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-11-30T16:25:15Z",
-                    "sha256": "cca1fc4989a617fbbb592ac34bb4497088d33868d9e6c98b54c10701aa7c9fb9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v2",
-                    "version": "v2"
-                },
-                {
-                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
-                    "created_at": "2026-12-02T13:57:55Z",
-                    "sha256": "4ab9ae69d6d0f331d1512814ce481ec5c94a0eb7f5a836bf5a8268d37ab36f4a",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-rat/files/rdf.yaml?version=v3",
-                    "version": "v3"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/faithful-chicken",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:16Z",
-                    "sha256": "022b122f06f0b9c711da669c913cc5222dfe1d8a24fc07d6129150d194516846",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-10-05T15:53:33Z",
-                    "sha256": "57dfa670fb64cac495b60aad795a3c28c1447eb78bdd84675a83e6e167e10ccd",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-11-30T15:52:00Z",
-                    "sha256": "9ced58efac620bef3a33af9dd0a99f99aa4f387a70c2fb5208e8d5ceff91bf05",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v2",
-                    "version": "v2"
-                },
-                {
-                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
-                    "created_at": "2026-12-02T13:09:08Z",
-                    "sha256": "4c5b05a4fd161408c9217cb006babb2873e21882af02873d2ba6c1dd9d4042b5",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/faithful-chicken/files/rdf.yaml?version=v3",
-                    "version": "v3"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/humorous-crab",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:16Z",
-                    "sha256": "1a12b7fa7ea67612caae21b07794b6221b1c6e86396dd145d11b0309ca598b8a",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-10-05T15:53:35Z",
-                    "sha256": "d223738a50ca9429d8cc58a9e27a4513c7668ac77ff3e9540ad26c0a3b9d3391",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-11-30T17:32:28Z",
-                    "sha256": "68ff06e46aafedc5ba1588f0c2c7d149a244b0b14710eccf19891b2977aacaad",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v2",
-                    "version": "v2"
-                },
-                {
-                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
-                    "created_at": "2026-12-02T13:31:06Z",
-                    "sha256": "a4a6ba3c88955b92bf41351ae3a30f0080f36919c2fcc5a5abf3163238493daf",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/humorous-crab/files/rdf.yaml?version=v3",
-                    "version": "v3"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/noisy-ox",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:16Z",
-                    "sha256": "d0b6de1da50f37b993e9b006be9f60c712b932bf9930b339b8f4d0efacdd97b7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-10-05T15:53:37Z",
-                    "sha256": "f545c336be9ab428f778d917153bbedc1e1563b71190bfa08316ce9804dd8018",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-11-30T16:08:44Z",
-                    "sha256": "4507cc130006b95a83cae51143dd8f8016effe7d38b8323fbb6b6800231f4171",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v2",
-                    "version": "v2"
-                },
-                {
-                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
-                    "created_at": "2026-12-02T13:28:49Z",
-                    "sha256": "e69d12187c4840f88981ba74657dc58bc47859eda03ee00b3bab1869556e6720",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/noisy-ox/files/rdf.yaml?version=v3",
-                    "version": "v3"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/greedy-whale",
             "type": "model",
             "versions": [
@@ -2130,105 +1010,6 @@
             ]
         },
         {
-            "id": "bioimage-io/diplomatic-bug",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:13Z",
-                    "sha256": "d256744aab8d284cb23093f1be066e0be9f33f01b5f951144ee1f0d0df35dfe9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-10-05T15:53:39Z",
-                    "sha256": "81f6de4ad149e0dbf1f0d6d821ae3af78f6ff7c8ca78827b6c8fe820c67a1382",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                },
-                {
-                    "comment": null,
-                    "created_at": "2026-11-30T16:02:29Z",
-                    "sha256": "bf633d9acd6ceb800e7940f01ab203e464b317c05b9e5781c2b1b082a9c5dec2",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v2",
-                    "version": "v2"
-                },
-                {
-                    "comment": "Corrects v2: the decoder's sha256 in rdf.yaml now matches the file served (v2 declared v1's), and the test now uses a box prompt (as v0 did) with outputs regenerated from these weights. Weights are byte-identical to v2, which are the files micro-sam pins.",
-                    "created_at": "2026-12-02T13:21:17Z",
-                    "sha256": "4501e9b7931a69fe734f21fb9bd5f8b92b60b495e61a83d78b960414bcd4bb58",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/diplomatic-bug/files/rdf.yaml?version=v3",
-                    "version": "v3"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/breezy-handbag",
-            "type": "notebook",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:13Z",
-                    "sha256": "534ff08b8a51453f2c2d101e45c8708e8d614a4f561862a4ea93bda483c0f58b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/breezy-handbag/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/invigorating-lab-coat",
-            "type": "notebook",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:12Z",
-                    "sha256": "fe6bdb96dccf24b647f6a4bc193dbf3b5d8b1e293ab595f235e74b42050dea1d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/invigorating-lab-coat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/uplifting-ice-cream",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:12Z",
-                    "sha256": "ee2c697f505c6962b94e339db02bc5d9bb2f554563965185753192642fc6e3fe",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/uplifting-ice-cream/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/stupendous-sheep",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Resolve the architecture environment via the packaged conda spec (conda:environment.yaml)",
-                    "created_at": "2025-07-01T22:43:12Z",
-                    "sha256": "a4dfb64a9a84bbc361db77ca5791a1683a64d5d288cbb62cab6b859427176edf",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-sheep/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/pioneering-goat",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:09Z",
-                    "sha256": "79dda8dcd3cf0ff38852a7a9b7cbbf4216f23587d370a22af6e533f3dcef7a98",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/pioneering-goat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/greedy-shark",
             "type": "model",
             "versions": [
@@ -2242,32 +1023,6 @@
             ]
         },
         {
-            "id": "bioimage-io/lucky-fox",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:08Z",
-                    "sha256": "d74a0e8a14ed4c1225f26cb868527dfa8c98705ec83e29bd19000ba2c518d378",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/lucky-fox/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/frank-water-buffalo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:08Z",
-                    "sha256": "1251527a921cc7c087eee7603bea7badd830c1c1003224fd72bcd7621af56c1f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/frank-water-buffalo/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/imjoy:vizarr",
             "type": "application",
             "versions": [
@@ -2276,19 +1031,6 @@
                     "created_at": "2025-07-01T22:43:08Z",
                     "sha256": "48c63550b01b7ca1119c370ef9d04a114f35d59814738e1af34bee780ef639dd",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/imjoy:vizarr/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/imjoy:ImageJ.JS",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:05Z",
-                    "sha256": "f0e663aabf0effccb3592f8385a07e7b658a86662e8cfff5bee0f5c801464709",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/imjoy:ImageJ.JS/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -2359,58 +1101,6 @@
             ]
         },
         {
-            "id": "bioimage-io/hpa:HPA-Classification",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:02Z",
-                    "sha256": "39742d75eede371052697f47f63e7bcb4840b7a07aefcee4ef18907aec09d3a7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/hpa:HPA-Classification/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fiji:Fiji",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:01Z",
-                    "sha256": "e6fa8acea535ff9de4d36fd62c215015434e73d2cf3263f92e612923a277150b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fiji:Fiji/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/dl4miceverywhere:DL4MicEverywhere",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:01Z",
-                    "sha256": "d9ad30ed63aba6dec09b3722a7eabbe9494c08fccce0c09a2d4559b9fc3d3a56",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dl4miceverywhere:DL4MicEverywhere/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/deepimagej:smlm-deepimagej",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:43:01Z",
-                    "sha256": "ffdd969f8c906ecb4ea640ccd94a04321e0daa89f762825b0f9d0380e5fe6f19",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/deepimagej:smlm-deepimagej/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/deepimagej:deepimagej",
             "type": "application",
             "versions": [
@@ -2419,71 +1109,6 @@
                     "created_at": "2025-07-01T22:42:58Z",
                     "sha256": "e5a7057fbd84871728a10cc48fef1b0c07223c3136076a63148ecd69d4be2794",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/deepimagej:deepimagej/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/biapy:biapy",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:57Z",
-                    "sha256": "d4918d7dc80401662a51fe26688f94c6cfaecef2d9a1a8d72f9e65255acfe372",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/biapy:biapy/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/ilastik:ilastik",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:59Z",
-                    "sha256": "a5960e08e37254440f02352acfe5fa03f189ce2de3ce739304b901bc97b39dc9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/ilastik:ilastik/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/philosophical-panda",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:55Z",
-                    "sha256": "bbad75237ecf4f9d9f6259b13b97fc01b5cbeb4e3ea672e72826608d68197a32",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/philosophical-panda/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/self-disciplined-blowfish",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:54Z",
-                    "sha256": "2fd95e20be75e454d9b90a89512560b2ad19cca2d464596093ff96733e8f5bdf",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/self-disciplined-blowfish/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/trustworthy-llama",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:54Z",
-                    "sha256": "2d75d89d23c0cfce6ed2bab89c4bf84d22ed8e29cbabf30e19661175c551f669",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/trustworthy-llama/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -2515,58 +1140,6 @@
             ]
         },
         {
-            "id": "bioimage-io/imjoy:BioImageIO-Packager",
-            "type": "application",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:51Z",
-                    "sha256": "fa2c40f13cd3df1c872610f12b23ace8c0dd1cf8829970fb468ec6be1a562658",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/imjoy:BioImageIO-Packager/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/exquisite-salad",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:42:39Z",
-                    "sha256": "616652c48360411cfb4bd46e058c73ccabe4f28440931151044850c025eb16d7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/exquisite-salad/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sublime-pizza",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:38Z",
-                    "sha256": "fe4726116c9987177f7610a8af158a25c8c07995f1ba8049ca98ed9906831f66",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sublime-pizza/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/good-butterfly",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Deleted environment.yaml",
-                    "created_at": "2025-07-01T22:42:30Z",
-                    "sha256": "8564791de27829fa6cbd57c98ccdcf4a8a27f322bf9ce138f25ef75ed07e3a15",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/good-butterfly/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/zealous-snail",
             "type": "model",
             "versions": [
@@ -2580,19 +1153,6 @@
             ]
         },
         {
-            "id": "bioimage-io/exuberant-parrot",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunetpp.py",
-                    "created_at": "2025-07-01T22:42:28Z",
-                    "sha256": "efc904a296ca745765fc9972a67734e9d421246c1fa8d9e246e3107572f44979",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/exuberant-parrot/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/resourceful-otter",
             "type": "model",
             "versions": [
@@ -2601,19 +1161,6 @@
                     "created_at": "2025-07-01T22:42:28Z",
                     "sha256": "12cfb84555463da66345b918bfea99c1026442be5855554b7ef6a68130abcb94",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-otter/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/merry-gorilla",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:42:27Z",
-                    "sha256": "0e4f1856f1452fb97d445fafea441a289598a4c839d4f08d22b3cce50e4ea2fc",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/merry-gorilla/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -2645,19 +1192,6 @@
             ]
         },
         {
-            "id": "bioimage-io/thoughtful-chipmunk",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:42:24Z",
-                    "sha256": "fa7c3aa75bc70e08f05f3234c329c3e77833c466cfa5c8256bb353a5e1e0d836",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/thoughtful-chipmunk/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/self-disciplined-honeybee",
             "type": "model",
             "versions": [
@@ -2684,32 +1218,6 @@
             ]
         },
         {
-            "id": "bioimage-io/frank-boar",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unext_v1.py",
-                    "created_at": "2025-07-01T22:42:21Z",
-                    "sha256": "7236b752090d78a3b10a6f5f22a6609ba98ecedae961504d46ee71b599b61a09",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/frank-boar/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/serious-lobster",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unext_v2.py",
-                    "created_at": "2025-07-01T22:42:21Z",
-                    "sha256": "a83df36655142ca94a4b3075a2b8213da78ee6c5ea165be619ea67e09001f7d7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/serious-lobster/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/artistic-eagle",
             "type": "model",
             "versions": [
@@ -2718,45 +1226,6 @@
                     "created_at": "2025-07-01T22:42:20Z",
                     "sha256": "8ec1670cfb9ae5d46875d11a17f449dd1242d0528b7fb09a0bd3d2baa272ca6b",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/artistic-eagle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/modest-cow",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:42:20Z",
-                    "sha256": "83f8cd5b11f9e9f5cc1d3b8161a7b76c7c7a0941feef89f61af01663080adaca",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/modest-cow/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/educated-water-buffalo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2025-07-01T22:42:19Z",
-                    "sha256": "b4fd55f16acae1306b50e521241ba8bba340bbb92c04657fa86a4baa9709365a",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/educated-water-buffalo/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/committed-octopus",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunet_se.py",
-                    "created_at": "2025-07-01T22:42:17Z",
-                    "sha256": "4b4fd5aafd3e648acdeec77f89f8b0b0d97c68218b677d402d7fb2ba7c8b80a9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/committed-octopus/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -2775,19 +1244,6 @@
             ]
         },
         {
-            "id": "bioimage-io/chatty-cat",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunetpp.py",
-                    "created_at": "2025-07-01T22:42:17Z",
-                    "sha256": "8a8b5232da58156622e19195e437b76cd7b22ae3732e82ef91f48a904bf7408d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/chatty-cat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/youthful-eagle",
             "type": "model",
             "versions": [
@@ -2796,110 +1252,6 @@
                     "created_at": "2025-07-01T22:42:18Z",
                     "sha256": "e4fd2cf25aaad4b378dc3573a156f1e26ac07d095ac85ad9c84300d6a9499e6b",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/youthful-eagle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/calm-otter",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unext_v2.py",
-                    "created_at": "2025-07-01T22:42:15Z",
-                    "sha256": "815172aeed8175d0c9b3b37946dde2209b168a27f40b68a35b328a3e6d7475d0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/calm-otter/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/ambitious-kangaroo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added environment.yaml",
-                    "created_at": "2025-07-01T22:42:13Z",
-                    "sha256": "c9900b7eaf9d41eaadd9a89f870a2ae6ba0b4d53c1bf279106669fe4ad99fe96",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/ambitious-kangaroo/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/unassuming-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added multiresunet.py",
-                    "created_at": "2025-07-01T22:42:12Z",
-                    "sha256": "063c3ff6f12236ba74cf4f58242399b33179361d43d88ff888b08fdb5808debb",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/unassuming-shark/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/poisonous-spider",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added attention_unet.py",
-                    "created_at": "2025-07-01T22:42:12Z",
-                    "sha256": "88bb58993f392dd04e22846256cdad7ed9b859ebad6daccb908dbce94fac8b1c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/poisonous-spider/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/jolly-duck",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unext_v1.py",
-                    "created_at": "2025-07-01T22:42:12Z",
-                    "sha256": "b52032fc002f0c9e8f722ff8ddf307e65085336b9519ab157c9dbbf8c0b7d2bd",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/jolly-duck/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/demanding-dromedary",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunet_se.py",
-                    "created_at": "2025-07-01T22:42:12Z",
-                    "sha256": "cf5ad223f32164c391e0885a74b67e4e517969dbda963746b439990ac8e04aa0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/demanding-dromedary/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/gleeful-skunk",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunet.py",
-                    "created_at": "2025-07-01T22:42:10Z",
-                    "sha256": "b7928b44a35e0a0cf04e610df1631906eaf7454423044f6e9f4c96619a045656",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/gleeful-skunk/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/rebellious-mouse",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added seunet.py",
-                    "created_at": "2025-07-01T22:42:07Z",
-                    "sha256": "0531e7f154b5cf4e09504b0e7965d140097ee1892aecd42565a097438fc484a1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/rebellious-mouse/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -2957,71 +1309,6 @@
             ]
         },
         {
-            "id": "bioimage-io/territorial-cricket",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unet.py",
-                    "created_at": "2025-07-01T22:42:04Z",
-                    "sha256": "46e008e043716fde60c0cbb2babf2260f2e39a025fa4e612b525b11629d655ec",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/territorial-cricket/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/conscientious-dromedary",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunet.py",
-                    "created_at": "2025-07-01T22:42:04Z",
-                    "sha256": "65e9aeb0741016103f7c20ea413f94d334eb1cb61091c630922cccdbf706fa40",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/conscientious-dromedary/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/bitter-cookie",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:42:03Z",
-                    "sha256": "ec8e26885e38bdbc84a559473fa788b3a59571fdcbbd80d9e5418690005c05fe",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/bitter-cookie/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/serious-turtle",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added environment.yaml",
-                    "created_at": "2025-07-01T22:42:03Z",
-                    "sha256": "dbc75d77ec9de055a987e0ac5106c70a9cabaed57e932f499f60327f53bd263c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/serious-turtle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/clean-squid",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unetr.py",
-                    "created_at": "2025-07-01T22:42:03Z",
-                    "sha256": "650421415dbde5e171409a41441e3bc41aded80127fb08a61d5cf4264cb0e882",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/clean-squid/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/vengeful-zebra",
             "type": "model",
             "versions": [
@@ -3030,19 +1317,6 @@
                     "created_at": "2025-07-01T22:42:00Z",
                     "sha256": "de4cf00049170d8ae0130d3655d9feb3f401771ea90d7b844356d7b4feddfb7a",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/vengeful-zebra/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/merry-water-buffalo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunet.py",
-                    "created_at": "2025-07-01T22:42:00Z",
-                    "sha256": "8b127b87f4b399830d7fc3be38eee69917cf339a0d98fc9c0022f5f63452d516",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/merry-water-buffalo/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -3061,19 +1335,6 @@
             ]
         },
         {
-            "id": "bioimage-io/funny-butterfly",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:41:59Z",
-                    "sha256": "a7776c910c7b3710a185736ca07f0707c0581b9b56bd7806903f067239c288e5",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/funny-butterfly/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/willing-whale",
             "type": "model",
             "versions": [
@@ -3087,124 +1348,6 @@
             ]
         },
         {
-            "id": "bioimage-io/plucky-koala",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unetr.py",
-                    "created_at": "2025-07-01T22:41:56Z",
-                    "sha256": "0e2de1065ea6f1f7941d1d44cba2fa060a6d5636e38f34553e1907bb4600be08",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/plucky-koala/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/jolly-ox",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added environment.yml",
-                    "created_at": "2025-07-01T22:41:55Z",
-                    "sha256": "ca99f4ecc333b4d9d951a8953a6000f94ef0ab7e1af99104c27299235d99679f",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/jolly-ox/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-08-06T10:18:44Z",
-                    "sha256": "92f5e8966b769bcbfc9fa3f50a33d5a0b648f16be17693fa33a4559c2d7ec4a7",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/jolly-ox/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/shy-lobster",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:41:56Z",
-                    "sha256": "77d95ae7bba359e102cb5fa235e6fb330bccdbb64ac9d561f8fb501db9477110",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/shy-lobster/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-08-06T11:08:24Z",
-                    "sha256": "b8222eb5681ae883864e83382bc2f5451a54b385847b74f3f62daae4ea0368fd",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/shy-lobster/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/educated-goat",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-07-01T22:41:55Z",
-                    "sha256": "979cda895c98b2095341f41a04126baf7d8447056e793ab562c66b08abdaaaae",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/educated-goat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/happy-honeybee",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unet.py",
-                    "created_at": "2025-07-01T22:41:55Z",
-                    "sha256": "48b83fa976b784492ff6374e559664d2d0d79333af7247e9308eda3a23688e88",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/happy-honeybee/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/intelligent-lion",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added resunetpp.py",
-                    "created_at": "2025-07-01T22:41:52Z",
-                    "sha256": "8db0a55c0c853092aa9450096e20e1dd7a7ea07c0347da74dff0fdd6dfe7352d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/intelligent-lion/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/idealistic-turtle",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added seunet.py",
-                    "created_at": "2025-07-01T22:41:52Z",
-                    "sha256": "305e9a71e83c3bd4b83e7fe5e1b0f2c483660c77ce6a40a376c57f17380933e5",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-turtle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/heroic-otter",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Deleted environment.yaml",
-                    "created_at": "2025-07-01T22:41:52Z",
-                    "sha256": "d2a30135c0e590c9113a72a737fa2d81acc5eb1179ae82c63c80dc1092150a72",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/heroic-otter/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/sincere-microbe",
             "type": "model",
             "versions": [
@@ -3213,32 +1356,6 @@
                     "created_at": "2025-07-01T22:41:52Z",
                     "sha256": "b5e166d2c52d805f87e40a91f756888d7c1553114cf7f732f5cfd51f6d7d1c41",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/sincere-microbe/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sympathetic-mosquito",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:41:50Z",
-                    "sha256": "22e836fb343ebd750b5b314b1aa31bd0f0d75ab69f025c8bca6d167800ce2439",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sympathetic-mosquito/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/patient-swan",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:41:48Z",
-                    "sha256": "b7842a5ece717b2e236c215916f948e049df6f14a5c64dd1a9ebd4c0876b3405",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/patient-swan/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -3270,71 +1387,6 @@
             ]
         },
         {
-            "id": "bioimage-io/efficient-raccoon",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2025-07-01T22:41:47Z",
-                    "sha256": "43da59420fff8c7b0dc394a70663bf2801a0db9a16a4a7a653b9c522f81629a1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/efficient-raccoon/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/zestful-bug",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added unetr.py",
-                    "created_at": "2025-07-01T22:41:47Z",
-                    "sha256": "437d8a01185773b9aef0e38ce59ea0dcdb7692f135ec3eeed56c63f31e6c1a3e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/zestful-bug/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/beautiful-sheep",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2026-07-18T23:18:08Z",
-                    "sha256": "89a23c110f9b21af14149f2d95ea7a39d67d25a148e64286217be9cc4ef3f5e8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/beautiful-sheep/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/thoughtful-bug",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2026-07-18T23:18:08Z",
-                    "sha256": "9bde50bd9549fe95f3fd41281f32ca3fdb1d33df7b8b7a2e026c355d0d2da645",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/thoughtful-bug/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/witty-whale",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Deleted ._cover.thumbnail.jpg",
-                    "created_at": "2025-07-24T18:45:39Z",
-                    "sha256": "f8622690eeff218f66943f16e309922189bd0095fefcc9f79c33045fb5a66ad0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/witty-whale/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/enthralling-flatshoe",
             "type": "tracking",
             "versions": [
@@ -3356,58 +1408,6 @@
                     "created_at": "2026-07-18T23:18:14Z",
                     "sha256": "0ab4009c924b3c090eb18ab160d2b3db752ed0047d7ed5bfc4a6bfd74e3d74bf",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/persistent-ladybird/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/joyful-pig",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2026-07-18T23:18:15Z",
-                    "sha256": "4fbef0e918c6f73c0fb10f9ecd6a2fdd8c815415d27fe8bc8e3cdf9f8518f67b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/joyful-pig/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/dazzling-crab",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2026-07-18T23:18:15Z",
-                    "sha256": "990474f07464fd1501e90ceea9abaefc7e8ed76e92836583e2a9684f3e18d966",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dazzling-crab/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/dazzling-blowfish",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by danialtza@gmail.com",
-                    "created_at": "2025-10-26T10:16:47Z",
-                    "sha256": "2b9174b1906897b84e92870f71d0ce2ab0c33c2c5ad92b88a656584cfb42dfd4",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/dazzling-blowfish/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/frosty-honey",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": "Published by danialtza@gmail.com",
-                    "created_at": "2025-10-26T10:14:06Z",
-                    "sha256": "24129933ca1421116c1317e1a09a9da1a5d7823a75a153712b11c0d8f2dcc0b3",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/frosty-honey/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -3465,117 +1465,6 @@
             ]
         },
         {
-            "id": "bioimage-io/kind-badger",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by mehdiseifi@gmail.com",
-                    "created_at": "2025-12-02T17:12:49Z",
-                    "sha256": "5e0eb8a68d253a7ecfbf3e8c20ab6d8703bba40ac7ebcd784051ba75c7b87e05",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/kind-badger/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/handsome-sloth",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by mehdiseifi@gmail.com",
-                    "created_at": "2025-12-02T18:06:00Z",
-                    "sha256": "1716b40db3859d5104bb3b4826f52a8aad67ee01bc2c76470ee225b7c2faff47",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/handsome-sloth/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/bountiful-paella",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2025-12-06T10:19:23Z",
-                    "sha256": "7b9305187d5de040740efd24db343dd49fd45d241269796123ec0820018cf762",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/bountiful-paella/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/proactive-snail",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2025-12-06T21:13:48Z",
-                    "sha256": "2ac248458d6f3792476879723a03ad042528c8bdf74a494175641c1a9441b898",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/proactive-snail/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/greedy-deer",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Added test-output.npy",
-                    "created_at": "2025-12-11T10:25:44Z",
-                    "sha256": "b671f120687fc130ab6322c2aa61b5ca1de6bff6ddc001f7e9d16db0b541db9b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/greedy-deer/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/talkative-mouse",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by vineethaljapur@gmail.com",
-                    "created_at": "2026-03-03T16:00:18Z",
-                    "sha256": "5ab84b2ef227e13004e3dbb1b11c0b1b4fcd5e2c01ea7e91e0dc4502a95219b0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/talkative-mouse/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/brave-monkey",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by vineethaljapur@gmail.com",
-                    "created_at": "2026-02-19T23:17:33Z",
-                    "sha256": "fd471e1313050df4c071f00458d6c86ff4dda8190b971d0a742445cd887d9206",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/brave-monkey/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/romantic-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by oeway007@gmail.com",
-                    "created_at": "2026-02-25T15:27:59Z",
-                    "sha256": "d60f18328ed247925bc9759abdff0ae083c86e98de662c95a5dd4f2b061502d1",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/romantic-shark/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-02-26T06:05:35Z",
-                    "sha256": "76d6fc0c58c89b2c18ae1553bdffb6eb23bc15376ca110ef22ad345c54d17f3d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/romantic-shark/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/reliable-waterbuffalo",
             "type": "model",
             "versions": [
@@ -3584,117 +1473,6 @@
                     "created_at": "2026-03-04T21:25:02Z",
                     "sha256": "35ee11be86e38484826a3872b77f2b7942a1f089e0af67a346b8b024b4410a76",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/reliable-waterbuffalo/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/tough-lion",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by bioimage-io (curator)",
-                    "created_at": "2026-07-27T14:50:10Z",
-                    "sha256": "ca4c0b64d18e677133f53ee4dac4c30fd92ec76036a5cb962083594c8f7e15c3",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/tough-lion/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/splendid-falafel",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": "Initial version",
-                    "created_at": "2026-04-30T14:49:47Z",
-                    "sha256": "ccb0e65dcca2c2816c8af3e10e292afa943b248810ba2e14a6c68005a7be7276",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/splendid-falafel/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/plucky-leopard",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated rdf.yaml",
-                    "created_at": "2026-05-01T10:13:51Z",
-                    "sha256": "f9cffac8d42a16dbcdf845cfa7944e5a5a18ff43493ebc6ddf2c6acaaf84b9e2",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/plucky-leopard/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-10-06T14:31:18Z",
-                    "sha256": "42f04750457f015960233aaef94e99e74f57ef6a2e04ead050b08520fddebb90",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/plucky-leopard/files/rdf.yaml?version=0.2.0",
-                    "version": "0.2.0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fearless-badger",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2026-05-19T13:10:20Z",
-                    "sha256": "60c8cce80ead55fa7141994504b3381fb3f2b8bf4d1a9f3ddbdf7f8e3a9af6df",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fearless-badger/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/placid-trex",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": null,
-                    "created_at": "2026-05-20T09:08:32Z",
-                    "sha256": "5db4f27530e03f6ee84612947658b3e05ee0c1a87e704cd9c147f70c54525fb4",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/placid-trex/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/lucky-boar",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by bioimage-io (curator)",
-                    "created_at": "2026-07-27T14:50:03Z",
-                    "sha256": "833fb3b22e3daa02a5a33f00b52ef2de2e1bbb3379dbfc96ca195c038d6e4d4e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/lucky-boar/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/resourceful-sheep",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by bioimage-io (curator)",
-                    "created_at": "2026-07-27T14:50:07Z",
-                    "sha256": "7711b27c25a370dfcdbec970b526505c51aab8fd6432f9a93e4d652607634444",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/resourceful-sheep/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/determined-cricket",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by bioimage-io (curator)",
-                    "created_at": "2026-07-27T14:49:55Z",
-                    "sha256": "1ab503678ff93693315d0548ae20825dd0d33ed31202a6986e4354d086d15a15",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/determined-cricket/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -3713,130 +1491,6 @@
             ]
         },
         {
-            "id": "bioimage-io/idealistic-eagle",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Fix scale_range axes: drop 'batch' so normalisation is per-sample not per-dataset; metadata-only, weights/test tensors unchanged",
-                    "created_at": "2026-07-10T21:20:24Z",
-                    "sha256": "16af5d03e6a6ebc8d1e6464828925592965be123d09a76db73cc7d9bd527af65",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-eagle/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                },
-                {
-                    "comment": "Cellpose-SAM v2: swap in the cpsam_v2 checkpoint (architecture unchanged), regenerate test_output.npy and sample_output.png, bump model version to 0.2.0",
-                    "created_at": "2026-08-21T21:22:49Z",
-                    "sha256": "4969ffc99950134411396507523c746e00f8a09ddf83c83215c1b6f2c8cc1b39",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/idealistic-eagle/files/rdf.yaml?version=v1",
-                    "version": "v1"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/famous-sheep",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Round 3 review accepted. bioimageio.core 0.10.4 passes 10/10 with reproducibility exact on CPU and GPU; BioEngine test passed; weight URLs verified against declared sha256; runs in cellpose4-runner. Manifest synced to rdf.yaml.",
-                    "created_at": "2026-08-22T09:01:31Z",
-                    "sha256": "24bce7927328de21016320918373ac28b676bae939c25969e77e9a66e749b320",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/famous-sheep/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/passionate-bug",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Round 3 review accepted. bioimageio.core 0.10.4 passes 10/10 with reproducibility exact on CPU and GPU; BioEngine test passed; weight URLs verified against declared sha256; runs in cellpose4-runner. Manifest synced to rdf.yaml.",
-                    "created_at": "2026-08-22T09:01:34Z",
-                    "sha256": "488ad1157d696d1a31dafd92e7867bac8124872797f46e411901d04b7af2156e",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/vain-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by reviewer (published server-side; UI blocked by Hypha reviewer-permission bug)",
-                    "created_at": "2026-07-20T16:10:35Z",
-                    "sha256": "bf9ad5fc82bd7109e1c31be368a3ac449cfc835619837cf98d4236d74ed2eff6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/vain-shark/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/naked-rabbit",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by github|49943582",
-                    "created_at": "2026-09-04T18:41:14Z",
-                    "sha256": "440a718df91ff243a3e581a42535e5cb3c676746c3569fcbb54c59a1faf56604",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/naked-rabbit/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/sneaky-panda",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by nils.mech@gmail.com",
-                    "created_at": "2026-09-16T12:19:59Z",
-                    "sha256": "3a83c89b2b982ee0495e871c126209c4c247dc213e8795d2fed47a3139b2956a",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/sneaky-panda/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/lively-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by nils.mech@gmail.com",
-                    "created_at": "2026-10-05T08:03:32Z",
-                    "sha256": "ca38458035ae38f7ed79ac7ce4e9bfb7fd1bb9f823c27ffd9dc4b4031324b49c",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/lively-shark/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/gregarious-seashell",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-10-09T15:58:13Z",
-                    "sha256": "bdb91092a08beb03169d77fec843137e2f553d150e4797479b1a36cf891ff2da",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/gregarious-seashell/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/playful-boar",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-10-09T15:59:15Z",
-                    "sha256": "a13fc241b1a46de1769bcc6dbe6b4f561e7bab747c008bc324e60c5b1ae31fa2",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/playful-boar/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/elegant-leopard",
             "type": "model",
             "versions": [
@@ -3845,97 +1499,6 @@
                     "created_at": "2026-10-09T16:04:35Z",
                     "sha256": "e64c5f2b376b061ed3a30a87370197cf4fb5a67d63cae62a590e064638bdd45a",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/elegant-leopard/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fast-ant",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by mehdiseifi@gmail.com",
-                    "created_at": "2026-10-18T14:13:14Z",
-                    "sha256": "9df7866cea72deb1eff01b16b7b26479e21e6bd5ba83cb982fb2be747f53e6e8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fast-ant/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/knowledgeable-mouse",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-10-20T15:47:47Z",
-                    "sha256": "6f2e7f3c1ad207f63a7c30520efd75f68425f9a6218fa19d111a51be19d36140",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/knowledgeable-mouse/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/content-fish",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-10-20T15:48:58Z",
-                    "sha256": "9c38fdab97f416b6304048ae0ae9309d8d21231448f03106f25e9416ba2daaab",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/content-fish/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/loyal-ant",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-10-20T15:49:37Z",
-                    "sha256": "9306967b8da1e73409f2b37954506dd208fcf3e73a901fe9df688b6879839613",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/loyal-ant/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/nervous-shark",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-10-20T15:50:12Z",
-                    "sha256": "1d570ab134786d4eeb48bbb23920a8625ff6077915ef4b34bc67d8ff58e506db",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/nervous-shark/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/confused-cow",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-10-20T15:50:47Z",
-                    "sha256": "62becd8e3f1a01c155818acbd1cbff98438ebcdff916f4572d47fe0a15d315dc",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/confused-cow/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/nice-flamingo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Updated model",
-                    "created_at": "2026-10-30T16:05:28Z",
-                    "sha256": "42cdb2e807bb7e23118ea5a387c699c4b9eaf9d9a958448e3ed9ed1a3fdc70f0",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/nice-flamingo/files/bioimageio.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -3980,19 +1543,6 @@
             ]
         },
         {
-            "id": "bioimage-io/passionate-rhino",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by github|32868330",
-                    "created_at": "2026-10-30T16:52:11Z",
-                    "sha256": "a1ce143c02038858bc97fcf903fda75d70c883075ce3930fb3bb62caa85f228d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-rhino/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/playful-scorpion",
             "type": "model",
             "versions": [
@@ -4001,19 +1551,6 @@
                     "created_at": "2026-10-30T16:54:56Z",
                     "sha256": "ac7c4f83ca8063374a7493ad3a5f6e9244a4785e76a5899ca7ac44c98383021d",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/playful-scorpion/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/brave-hedgehog",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-25T21:39:36Z",
-                    "sha256": "dc3c3f2ddb069ca311930a499a4cea02842b09908fca9156d44616fd3c8ac06d",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/brave-hedgehog/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
             ]
@@ -4045,175 +1582,6 @@
             ]
         },
         {
-            "id": "bioimage-io/funny-bug",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:04:33Z",
-                    "sha256": "a0b7328cd12f779bb3dfb9993244cc3bd114c79f56fb03d964e756f63699b839",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/funny-bug/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/adaptable-microbe",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:05:00Z",
-                    "sha256": "c9b4fe4d8d17a2e36b411b5ccdbed2cd888e237a0c9de18c9a3692a67bcad1d8",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/adaptable-microbe/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/loyal-butterfly",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:05:27Z",
-                    "sha256": "87cd19e4e45811c7c7d737e0248d5769b747652bae0bf1b4e9cefb2d13b16474",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/loyal-butterfly/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/quiet-lobster",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:05:55Z",
-                    "sha256": "d8569d87e1569acc2493c0db4932dd25cecbed69dd836e46d0a82172b8231ff9",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/quiet-lobster/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/angry-flamingo",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:07:25Z",
-                    "sha256": "e762cad55975fb55dc16aedad52eacafa5715b13e8e4a0dc2c2abb8a3cfad966",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/angry-flamingo/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/hardworking-parrot",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:07:48Z",
-                    "sha256": "f60662b8a8b4e8df4472f8ef998e6720f48cd8e5c47df26046614c7037fd21ad",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/hardworking-parrot/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/generous-lobster",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:08:10Z",
-                    "sha256": "4e09a7df1487746e7fbf3ed3f83821861bcc76a359c60a4d0c78b93ded5e3b96",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/generous-lobster/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/determined-bat",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:08:32Z",
-                    "sha256": "2227ee47926dd3d255c7f6642bb51d386d43819050c82556a05baf9660539bec",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/determined-bat/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/discreet-angelfish",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by c.pape@gmx.net",
-                    "created_at": "2026-11-26T14:08:57Z",
-                    "sha256": "a3d2c9d023ed2f6bf995da2df8f1e5597a5c70599733b18ab7de3c49cc1745cb",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/discreet-angelfish/files/rdf.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/irresistible-falafel",
-            "type": "dataset",
-            "versions": [
-                {
-                    "comment": "Published by danialtza@gmail.com",
-                    "created_at": "2026-12-10T19:42:33Z",
-                    "sha256": "c4c89b05dd9cf57b1a34339b85ce41ec4d9c27d7e495c9d8a633c4b0502100b4",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/irresistible-falafel/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/fast-skunk",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by thefynnbe@gmail.com",
-                    "created_at": "2026-12-16T13:11:26Z",
-                    "sha256": "f646f1a4f34c177836246ce6eaa5668b3ce5a4522f46aae68e00bc296d4f0a6b",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/fast-skunk/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/cheerful-elephant",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Published by thefynnbe@gmail.com",
-                    "created_at": "2026-12-16T13:14:26Z",
-                    "sha256": "3dd1f921261f069e095dfce639d7460b599ca6e26e35ea353e37417d52a1eca6",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/cheerful-elephant/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
-            "id": "bioimage-io/gorgeous-monkey",
-            "type": "model",
-            "versions": [
-                {
-                    "comment": "Accepted by google-oauth2|109398169297807010606",
-                    "created_at": "2026-12-16T09:06:35Z",
-                    "sha256": "ab1faca90c8f587b2ca241cd55054b05a84a8a8bcb1e5d0cd6cc27b32fef2f67",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/gorgeous-monkey/files/bioimageio.yaml?version=v0",
-                    "version": "v0"
-                }
-            ]
-        },
-        {
             "id": "bioimage-io/passionate-peacock",
             "type": "model",
             "versions": [
@@ -4227,19 +1595,19 @@
             ]
         },
         {
-            "id": "bioimage-io/stupendous-trex",
+            "id": "bioimage-io/romantic-sheep",
             "type": "model",
             "versions": [
                 {
-                    "comment": "Published by thefynnbe@gmail.com",
-                    "created_at": "2026-12-16T20:49:16Z",
-                    "sha256": "920ab988add80453b1c172b8526df808d1fb05e21a34a844632cc8acc790b3e4",
-                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/stupendous-trex/files/bioimageio.yaml?version=v0",
+                    "comment": "Published by danialtza@gmail.com",
+                    "created_at": "2026-12-22T14:26:21Z",
+                    "sha256": "7f2261764844b25adc437547c83ffbc768fd953030a9bb9a32235b5adfe33fbb",
+                    "source": "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/bioimageio.yaml?version=v0",
                     "version": "v0"
                 }
             ]
         }
     ],
-    "timestamp": "2026-12-22T00:19:13.100069",
-    "total": 311
+    "timestamp": "2026-12-23T09:15:05.719463",
+    "total": 121
 }

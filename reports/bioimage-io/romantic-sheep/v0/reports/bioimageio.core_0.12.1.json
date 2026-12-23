@@ -1,0 +1,226 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "bioimageio.yaml",
+                    "known_files": {
+                        "cover.png": "0e7f901412430d0be5b374a417e1e82ee5e2a48a86f070fab742d9e94de5a32a",
+                        "documentation.md": "00d611209ecf295048d1a615836d34a26795564a425f5c88cf09df36ebc2fd0a",
+                        "environment.yaml": "94ed2a1b95db022d61fe1fb26a6990ea92b924d637048f8944bc9d81cf9bc704",
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/cover.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/documentation.md?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/environment.yaml?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/model.py?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/test-input.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/test-output.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/weights.pt?version=v0": null,
+                        "model.py": "367b77edccdc7e7fee589e2cbae4db3885e8acf8a4e22da792e2159ce4f2d7f6",
+                        "test-input.npy": "03f62935dba05a0e5efcca1c772e89cb32e0962889bea3992b2e60ed99767c6b",
+                        "test-output.npy": "810cd194a4eb6fd31f2d71cc16a299a253f1b362ffd083ee1bbd17ffc96d4f94",
+                        "weights.pt": "74ed162717578e73399a8ed63a16c6b963c7abf5859060f9760e871e4e099020"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files?version=v0",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.17",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "description"
+                        ],
+                        "msg": "Description longer than 512 characters.",
+                        "severity": 30,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "documentation"
+                        ],
+                        "msg": "No '# Validation' (sub)section found in source=RelativePath('documentation.md') sha256='00d611209ecf295048d1a615836d34a26795564a425f5c88cf09df36ebc2fd0a'.",
+                        "severity": 30,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "inputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    },
+                    {
+                        "loc": [
+                            "outputs",
+                            0,
+                            "sample_tensor"
+                        ],
+                        "msg": "Needs to be filled for FAIR compliance",
+                        "severity": 35,
+                        "type": "warning"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Created conda environment 'f4278dac75546c573b2dd6dd3ea14763f040dcbaf00b7952a0089aa5845b524d'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "pip",
+                        {
+                            "pip": [
+                                "cellpose==4.2.1.1"
+                            ]
+                        },
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "python>=3.11"
+                    ],
+                    "name": "cellpose-sam-student"
+                },
+                "saved_conda_compare": "Success. All the packages in the specification file are present in the environment with matching version and build string.\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output `output0`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Reproduce test outputs from test inputs blockwise (pytorch_state_dict)",
+                "recommended_env": {
+                    "channels": [
+                        "conda-forge",
+                        "nodefaults"
+                    ],
+                    "dependencies": [
+                        "pip",
+                        {
+                            "pip": [
+                                "cellpose==4.2.1.1"
+                            ]
+                        },
+                        "conda-forge::bioimageio.core>=0.9.4",
+                        "python>=3.11"
+                    ],
+                    "name": "cellpose-sam-student"
+                },
+                "saved_conda_compare": "Success. All the packages in the specification file are present in the environment with matching version and build string.\n",
+                "status": "passed",
+                "warnings": [
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Duplicated test inputs along the singleton batch dimension for blockwise reproduction.",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    },
+                    {
+                        "loc": [
+                            "weights",
+                            "pytorch_state_dict"
+                        ],
+                        "msg": "Output `output0`: all elements agree with expected values. ",
+                        "severity": 20,
+                        "type": "bioimageio.core"
+                    }
+                ]
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Run pytorch_state_dict inference for inputs with batch_size: 1 and size parameter n: 0",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.17.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.5.17",
+        "id": "romantic-sheep",
+        "metadata_completeness": 0.44339622641509435,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/romantic-sheep/files/bioimageio.yaml?version=v0",
+        "status": "passed",
+        "traceback": null,
+        "type": "model",
+        "version": "0.1.0",
+        "warnings": null
+    },
+    "error": null,
+    "links": [
+        "bioimageio/bioimageio.core"
+    ],
+    "score": 1.0,
+    "status": "passed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.12.1"
+}
