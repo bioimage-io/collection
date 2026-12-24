@@ -1,0 +1,12 @@
+{
+    "badge": null,
+    "details": "[all] The 'cellpose_flow_dynamics' post-processing is only supported in BiaPy models (tagged 'biapy')\n",
+    "error": "[all] The 'cellpose_flow_dynamics' post-processing is only supported in BiaPy models (tagged 'biapy')\n",
+    "links": [
+        "biapy/biapy"
+    ],
+    "score": 0.0,
+    "status": "failed",
+    "tool": "biapy",
+    "tool_version": "3.7.4"
+}
