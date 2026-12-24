@@ -1,0 +1,12 @@
+{
+    "badge": null,
+    "details": "[all] A model with the 'cellpose_flow_dynamics' post-processing needs its raw output to be BiaPy's channels Gv+Gh+F, in this order, named in the 'output_channel_info' of its architecture or, without it, in the 'representation:' line of its description. Found: None\n",
+    "error": "[all] A model with the 'cellpose_flow_dynamics' post-processing needs its raw output to be BiaPy's channels Gv+Gh+F, in this order, named in the 'output_channel_info' of its architecture or, without it, in the 'representation:' line of its description. Found: None\n",
+    "links": [
+        "biapy/biapy"
+    ],
+    "score": 0.0,
+    "status": "failed",
+    "tool": "biapy",
+    "tool_version": "3.7.4"
+}

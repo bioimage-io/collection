@@ -214,6 +214,7 @@
             "biapy_3.7.1": 0.0,
             "biapy_3.7.2": 0.0,
             "biapy_3.7.3": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.10.4": 0.5,
             "bioimageio.core_0.11.0": 1.0,
             "bioimageio.core_0.12.0": 1.0,
@@ -278,6 +279,16 @@
                 "badge": null,
                 "details": "[all] Model has incompatible dependencies: cellpose\n",
                 "error": "[all] Model has incompatible dependencies: cellpose\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
+                "badge": null,
+                "details": "[all] The 'cellpose_flow_dynamics' post-processing is only supported in BiaPy models (tagged 'biapy')\n",
+                "error": "[all] The 'cellpose_flow_dynamics' post-processing is only supported in BiaPy models (tagged 'biapy')\n",
                 "links": [
                     "biapy/biapy"
                 ],

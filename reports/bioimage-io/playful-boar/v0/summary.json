@@ -288,6 +288,7 @@
             "biapy_3.7.1": 0.0,
             "biapy_3.7.2": 0.0,
             "biapy_3.7.3": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 1.0,
             "bioimageio.core_0.12.1": 0.0,
@@ -324,6 +325,16 @@
                 "status": "failed"
             },
             "3.7.3": {
+                "badge": null,
+                "details": "[all] Model has incompatible dependencies: careamics @ git+https://github.com/CAREamics/careamics.git@da6ba955bc08ead5ef9c7c574450ba6511cc9d68\n",
+                "error": "[all] Model has incompatible dependencies: careamics @ git+https://github.com/CAREamics/careamics.git@da6ba955bc08ead5ef9c7c574450ba6511cc9d68\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "[all] Model has incompatible dependencies: careamics @ git+https://github.com/CAREamics/careamics.git@da6ba955bc08ead5ef9c7c574450ba6511cc9d68\n",
                 "error": "[all] Model has incompatible dependencies: careamics @ git+https://github.com/CAREamics/careamics.git@da6ba955bc08ead5ef9c7c574450ba6511cc9d68\n",
