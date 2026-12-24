@@ -234,13 +234,14 @@
         "core_compatibility": 0.8,
         "metadata_completeness": 0.7121212121212122,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.7780303030303031,
-        "overall_partner_tool_compatibility": 0.6,
+        "overall_compatibility": 0.8613636363636363,
+        "overall_partner_tool_compatibility": 0.9333333333333332,
         "tool_compatibility": {
             "biapy": 1.0,
             "bioimageio.core": 0.8,
             "careamics": 0.0,
             "deepimagej": 0.0,
+            "eosc": 1.0,
             "ilastik": 0.8
         },
         "tool_compatibility_version_specific": {
@@ -252,6 +253,7 @@
             "biapy_3.7.1": 1.0,
             "biapy_3.7.2": 1.0,
             "biapy_3.7.3": 1.0,
+            "biapy_3.7.4": 1.0,
             "bioimageio.core_0.10.0": 1.0,
             "bioimageio.core_0.10.2": 1.0,
             "bioimageio.core_0.10.3": 1.0,
@@ -277,6 +279,7 @@
             "careamics_0.3.5": 0.0,
             "deepimagej_3.1.0-snapshot": 0.0,
             "deepimagej_3.2.0-snapshot": 0.0,
+            "eosc_0.0.1": 1.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 1.0,
             "ilastik_1.4.2b10": 1.0,
@@ -365,6 +368,16 @@
                 "status": "passed"
             },
             "3.7.3": {
+                "badge": null,
+                "details": "",
+                "error": "",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 1.0,
+                "status": "passed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "",
                 "error": "",
@@ -2233,6 +2246,16 @@
                 ],
                 "score": 0.0,
                 "status": "failed"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Model is listed as AI4EOSC compatible in https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json. ",
+                "error": null,
+                "links": [],
+                "score": 1.0,
+                "status": "passed"
             }
         },
         "ilastik": {

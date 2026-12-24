@@ -252,23 +252,26 @@
         "core_compatibility": 1.0,
         "metadata_completeness": 0.46788990825688076,
         "metadata_format": 1.0,
-        "overall_compatibility": 0.6169724770642202,
-        "overall_partner_tool_compatibility": 0.0,
+        "overall_compatibility": 0.7003058103975536,
+        "overall_partner_tool_compatibility": 0.3333333333333333,
         "tool_compatibility": {
             "biapy": 0.0,
             "bioimageio.core": 1.0,
             "careamics": 0.0,
+            "eosc": 1.0,
             "ilastik": 0.0
         },
         "tool_compatibility_version_specific": {
             "biapy_3.7.1": 0.0,
             "biapy_3.7.2": 0.0,
             "biapy_3.7.3": 0.0,
+            "biapy_3.7.4": 0.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 1.0,
             "bioimageio.core_0.12.1": 1.0,
             "careamics_0.3.4": 0.0,
             "careamics_0.3.5": 0.0,
+            "eosc_0.0.1": 1.0,
             "ilastik_1.4.1.post1": 0.0,
             "ilastik_1.4.2": 0.0,
             "ilastik_1.5.0a3": 0.0,
@@ -300,6 +303,16 @@
                 "status": "failed"
             },
             "3.7.3": {
+                "badge": null,
+                "details": "[all] Model has incompatible dependencies: torchcfm\n",
+                "error": "[all] Model has incompatible dependencies: torchcfm\n",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 0.0,
+                "status": "failed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "[all] Model has incompatible dependencies: torchcfm\n",
                 "error": "[all] Model has incompatible dependencies: torchcfm\n",
@@ -882,6 +895,16 @@
                 "links": [],
                 "score": 0.0,
                 "status": "not-applicable"
+            }
+        },
+        "eosc": {
+            "0.0.1": {
+                "badge": null,
+                "details": "Model is listed as AI4EOSC compatible in https://raw.githubusercontent.com/ai4os/ai4os-ai4life-loader/main/models/filtered_models.json. ",
+                "error": null,
+                "links": [],
+                "score": 1.0,
+                "status": "passed"
             }
         },
         "ilastik": {
