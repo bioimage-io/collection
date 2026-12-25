@@ -243,6 +243,7 @@
             "biapy_3.7.1": 1.0,
             "biapy_3.7.2": 1.0,
             "biapy_3.7.3": 1.0,
+            "biapy_3.7.4": 1.0,
             "bioimageio.core_0.11.0": 0.5,
             "bioimageio.core_0.12.0": 0.0,
             "bioimageio.core_0.12.1": 0.0,
@@ -279,6 +280,16 @@
                 "status": "passed"
             },
             "3.7.3": {
+                "badge": null,
+                "details": "",
+                "error": "",
+                "links": [
+                    "biapy/biapy"
+                ],
+                "score": 1.0,
+                "status": "passed"
+            },
+            "3.7.4": {
                 "badge": null,
                 "details": "",
                 "error": "",
