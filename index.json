@@ -3739,7 +3739,7 @@
                 {
                     "comment": "Round 3 review accepted. bioimageio.core 0.10.4 passes 10/10 with reproducibility exact on CPU and GPU; BioEngine test passed; weight URLs verified against declared sha256; runs in cellpose4-runner. Manifest synced to rdf.yaml.",
                     "created_at": "2026-08-22T09:01:31Z",
-                    "sha256": "24bce7927328de21016320918373ac28b676bae939c25969e77e9a66e749b320",
+                    "sha256": "bb80e71bcefe4b5624493798ca89b389e2a056dd508c2c680aab9ca3c6308a78",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/famous-sheep/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
@@ -3752,7 +3752,7 @@
                 {
                     "comment": "Round 3 review accepted. bioimageio.core 0.10.4 passes 10/10 with reproducibility exact on CPU and GPU; BioEngine test passed; weight URLs verified against declared sha256; runs in cellpose4-runner. Manifest synced to rdf.yaml.",
                     "created_at": "2026-08-22T09:01:34Z",
-                    "sha256": "488ad1157d696d1a31dafd92e7867bac8124872797f46e411901d04b7af2156e",
+                    "sha256": "e8a6c32db6d4877215c52b5c55b99e1c5184e46cbb3eaad543428480051ea24a",
                     "source": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/rdf.yaml?version=v0",
                     "version": "v0"
                 }
@@ -4266,6 +4266,6 @@
             ]
         }
     ],
-    "timestamp": "2026-12-27T05:00:55.319221",
+    "timestamp": "2026-12-28T05:26:44.323062",
     "total": 313
 }
