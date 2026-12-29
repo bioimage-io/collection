@@ -18,6 +18,11 @@
                 "affiliation": "Neuroscience and Life Sciences Department, Universidad Carlos III de Madrid",
                 "email": "guillerm@pa.uc3m.es",
                 "github_user": "GolpedeRemo37"
+            },
+            {
+                "name": "Nils Mechtel",
+                "affiliation": "KTH Royal Institute of Technology, AICell Lab",
+                "github_user": "nilsmechtel"
             }
         ],
         "packaged_by": [
@@ -245,6 +250,6 @@
             }
         }
     },
-    "rdf_yaml_sha256": "e8a6c32db6d4877215c52b5c55b99e1c5184e46cbb3eaad543428480051ea24a",
+    "rdf_yaml_sha256": "cc97204df7b0e069dec8dd689240a3502d7c277ad7812bc6847d67df67237a85",
     "status": "untested"
 }
