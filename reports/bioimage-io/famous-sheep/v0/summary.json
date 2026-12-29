@@ -138,6 +138,11 @@
                 "email": "guillerm@pa.uc3m.es",
                 "github_user": "GolpedeRemo37",
                 "name": "Guillermo Rey-Paniagua"
+            },
+            {
+                "affiliation": "KTH Royal Institute of Technology, AICell Lab",
+                "github_user": "nilsmechtel",
+                "name": "Nils Mechtel"
             }
         ],
         "name": "CellposeDINO ViT-L 2D Microscopy Instance Segmenter",
@@ -245,7 +250,7 @@
             }
         }
     },
-    "rdf_yaml_sha256": "bb80e71bcefe4b5624493798ca89b389e2a056dd508c2c680aab9ca3c6308a78",
+    "rdf_yaml_sha256": "1aa943986ebe4826d740d676a58a365c679ccfdc6e1a9980fba1e30b5ec0d559",
     "scores": {
         "core_compatibility": 0.5,
         "metadata_completeness": 0.4479166666666667,
