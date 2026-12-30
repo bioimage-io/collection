@@ -1,0 +1,119 @@
+{
+    "badge": null,
+    "details": {
+        "details": [
+            {
+                "context": {
+                    "file_name": "rdf.yaml",
+                    "known_files": {
+                        "README.md": "ce6820657b9121d45db5c4615a95c6558b3a0ce793da1a0eec026ed930d8ff45",
+                        "cover.jpg": "ebbe6b5c498e64cc21089a4c7539b39dcca53bb4d213dd219bd8365828657405",
+                        "cover_boundaries.jpg": "e2baefeefb71adaf092157a83d548d1eeea3b0495e08654a493f6b81a60f0575",
+                        "cover_input_output.jpg": "c3feb1d8df75f71312bc76bf02f0443810812c1059f57558d5ff0afcbc079c31",
+                        "cover_labels.jpg": "7899c78c1a8c7f2bed6af3dbe881036e1ae5cbd4d76e2f4899230437b9ac45c5",
+                        "cpdino_vitb_instance_labels_arch.py": "5fb5a9b451c298b155badd78b0a491235a46632ace23b71c95ca04e3c310ea4f",
+                        "environment.yaml": "dd636a815b4e54b16530dce9d899548a0c1040857071510f1c4885fd0d4cb465",
+                        "https://arxiv.org/abs/2508.10104": null,
+                        "https://doi.org/10.1038/s41592-020-01018-x": null,
+                        "https://doi.org/10.1038/s41592-022-01663-4": null,
+                        "https://github.com/MouseLand/cellpose": null,
+                        "https://huggingface.co/mouseland/cellpose-sam/resolve/main/cpdino-vitb": "3ed4c06a3963ab13ff377d4e2957174aaaf637434eb031ae9931fcbfaf9a217f",
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/README.md?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/cover.jpg?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/cover_boundaries.jpg?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/cover_input_output.jpg?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/cover_labels.jpg?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/cpdino_vitb_instance_labels_arch.py?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/environment.yaml?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/sample_input.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/sample_output.png?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/test_input.npy?version=v0": null,
+                        "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/test_output.npy?version=v0": null,
+                        "sample_input.png": "28417a3f87ec960155fd441e26bfcf9b005b04d5ae728b55a7302cb9e5d16fa9",
+                        "sample_output.png": "7bd419534babd08381a54188ffd9a9c25738a48ef63bbf7e35ac57107f42d63a",
+                        "test_input.npy": "716df1cdfa5a9b26e89ae4d359ed3c2ed5ca23a8ba817b8f85b65e6ea08802d7",
+                        "test_output.npy": "56ccc67461498c3b1edcef30fc03858eea72bfc76da0339411540989f7820869"
+                    },
+                    "original_source_name": null,
+                    "perform_io_checks": true,
+                    "root": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files?version=v0",
+                    "update_hashes": false
+                },
+                "errors": [],
+                "loc": [],
+                "name": "Successfully created `ModelDescr` instance.",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.15",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [],
+                "loc": [
+                    "weights",
+                    "pytorch_state_dict"
+                ],
+                "name": "Found existing conda environment '71bddd08f4bfa68919e5c8ad22db2eb7d3e4547ff8060f6a5ffda7068cce6a70'",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "passed",
+                "warnings": []
+            },
+            {
+                "context": null,
+                "errors": [
+                    {
+                        "loc": [],
+                        "msg": "Value error, Error calling function `package_file_descr_serializer`: TypeError: 'index_key' is expected to be an integer or a string, got 'SerializationInfo(include=None, exclude=None, context=None, mode='json', by_alias=False, exclude_unset=True, exclude_defaults=False, exclude_none=False, exclude_computed_fields=False, round_trip=False, serialize_as_any=False)'",
+                        "traceback_html": "",
+                        "traceback_md": "",
+                        "type": "value_error",
+                        "with_traceback": false
+                    }
+                ],
+                "loc": [],
+                "name": "bioimageio.spec format validation model 0.5.10",
+                "recommended_env": null,
+                "saved_conda_compare": null,
+                "status": "failed",
+                "warnings": []
+            }
+        ],
+        "env": [
+            [
+                "bioimageio.spec",
+                "0.5.15.0",
+                "",
+                ""
+            ]
+        ],
+        "format_version": "0.5.15",
+        "id": null,
+        "metadata_completeness": 0.4375,
+        "name": "bioimageio format validation",
+        "saved_conda_list": "Error while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\nError while loading conda entry point: conda-anaconda-telemetry (cannot import name '_ExtendedAttributes' from 'opentelemetry.util.types' (/home/runner/.local/lib/python3.14/site-packages/opentelemetry/util/types.py))\n# packages in environment at /home/runner/miniconda3/envs/core:\n#\n# Name                     Version          Build            Channel\n",
+        "source_name": "https://hypha.aicell.io/bioimage-io/artifacts/passionate-bug/files/rdf.yaml?version=v0",
+        "status": "valid-format",
+        "traceback": null,
+        "type": "model",
+        "version": "0.1.6",
+        "warnings": null
+    },
+    "error": "Value error, Error calling function `package_file_descr_serializer`: TypeError: 'index_key' is expected to be an integer or a string, got 'SerializationInfo(include=None, exclude=None, context=None, mode='json', by_alias=False, exclude_unset=True, exclude_defaults=False, exclude_none=False, exclude_computed_fields=False, round_trip=False, serialize_as_any=False)'",
+    "links": [],
+    "score": 0.5,
+    "status": "failed",
+    "tool": "bioimageio.core",
+    "tool_version": "0.12.0"
+}
