@@ -289,7 +289,7 @@
             "biapy": 1.0,
             "bioimageio.core": 0.75,
             "careamics": 0.0,
-            "deepimagej": 0.9,
+            "deepimagej": 0.0,
             "eosc": 1.0,
             "ilastik": 1.0
         },
